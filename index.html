@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GolfLens – Golf Launch Monitor App for Android | Samsung Galaxy</title>
+<meta name="description" content="GolfLens is a golf launch monitor app for Android. Your Samsung Galaxy or other Android phone films every shot at 240 fps and measures ball speed, launch angle and carry – no extra hardware. Play 18 holes and see every shot on a big screen.">
+<meta name="keywords" content="golf launch monitor, launch monitor app, golf launch monitor android, launch monitor samsung, golf app android, phone launch monitor, ball speed, carry distance, golf simulator app">
+<link rel="canonical" href="https://golflens.no/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0d2219">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GolfLens">
+<meta property="og:url" content="https://golflens.no/">
+<meta property="og:title" content="GolfLens – your Android phone is the golf launch monitor">
+<meta property="og:description" content="Ball speed, launch and carry for every club from your Android phone. Play 18 holes and see every shot fly on a big screen. No extra hardware.">
+<meta property="og:image" content="https://golflens.no/live-hole-in-one.jpg">
+<meta property="og:image:width" content="1600"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GolfLens – Golf Launch Monitor App for Android">
+<meta name="twitter:description" content="Your Android phone films every shot at 240 fps and measures ball speed, launch and carry. Play 18 holes on a big screen.">
+<meta name="twitter:image" content="https://golflens.no/live-hole-in-one.jpg">
+<link rel="apple-touch-icon" href="icon-512.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GolfLens – Golf Launch Monitor", "alternateName": "GolfLens", "url": "https://golflens.no/", "applicationCategory": "SportsApplication", "operatingSystem": "Android 9+", "description": "GolfLens is a golf launch monitor app for Android. Your Samsung Galaxy or other Android phone films every shot at 240 fps and measures ball speed, launch angle and carry – no extra hardware. Play 18 holes and see every shot on a big screen.", "image": "https://golflens.no/live-hole-in-one.jpg", "installUrl": "https://play.google.com/store/apps/details?id=no.golflens", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "NOK"}, "publisher": {"@type": "Organization", "name": "GolfLens", "url": "https://golflens.no/"}}, {"@context": "https://schema.org", "@type": "Organization", "name": "GolfLens", "url": "https://golflens.no/", "logo": "https://golflens.no/icon-512.png", "email": "golflens.support@gmail.com", "sameAs": ["https://www.youtube.com/@GolfLensLM", "https://discord.gg/vmcWFea8q", "https://play.google.com/store/apps/details?id=no.golflens"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is GolfLens a golf launch monitor app for Android?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. GolfLens turns an Android phone into a golf launch monitor. The phone lies behind the ball, films the shot in slow motion at 240 frames per second and measures ball speed, launch angle and start direction. Carry, total and peak height are calculated from a ball-flight model. There is no extra device to buy."}}, {"@type": "Question", "name": "Does it work on Samsung Galaxy phones?", "acceptedAnswer": {"@type": "Answer", "text": "GolfLens is tested on Samsung Galaxy S23 and Galaxy S26 Ultra. Other Android phones that can film 240 fps slow motion in an app (Android 9 or newer) can work too. The app checks your camera the first time you open it and tells you plainly whether your phone can measure."}}, {"@type": "Question", "name": "Do I need a tripod?", "acceptedAnswer": {"@type": "Answer", "text": "No. Stand the phone in landscape on its long edge, camera at the top, and lean it on a shoe, a ball box or a water bottle about 60 cm behind the ball. The lens should be about 6 to 10 cm above the ground."}}, {"@type": "Question", "name": "Is spin measured?", "acceptedAnswer": {"@type": "Answer", "text": "No. Spin is estimated from the club, ball speed and launch. Ball speed and launch are what decide most of the carry, and those are measured."}}, {"@type": "Question", "name": "What does GolfLens cost?", "acceptedAnswer": {"@type": "Answer", "text": "The free version measures 10 shots every day with every number. GolfLens Pro costs 99 kr a month or 799 kr a year in Norway, with a 7-day free trial for new subscribers, billed through Google Play in your own currency."}}, {"@type": "Question", "name": "Can I play a round of golf with it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. GolfLens Links has 18 holes, par 72, with fairways, rough, bunkers, water and an island green. Your measured shots decide where the ball lands, and chips and putts are played out with real golfers' odds."}}]}]</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a product site for golfers, calm and confident, range at evening
+   IDEA the driving range itself: mown stripes, distance flags, a ball flight with its carry marked like a range sign
+   PICTURE full-bleed evening range with the phone leaning on a bottle, the flight arc and the carry sign
+   COLOUR fairway night green #0d2219 ground, mown greens, ball white, GolfLens lime #d4f53c accent; sand #efe8d8 bands below
+   TYPE Barlow Condensed 700 (range signage, numbers) + Barlow
+   LAYOUT laptop: scene full width, title in the quiet sky top-left, readout card bottom-right; phone: title, scene, card */
+:root{color-scheme:light dark;--bg:light-dark(#f6f2e7,#0b1a13);--ink:light-dark(#10231a,#e9efe9);--mut:light-dark(#4a5d52,#a9b8ae);--card:light-dark(#ffffff,#12261c);--line:light-dark(#dcd5c2,#22392d);--sand:light-dark(#efe8d8,#102119);--deep:#0d2219;--lime:#d4f53c;--fair:#3b8a55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--lime);color:#0d2219;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{filter:brightness(1.06)}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(8px);color:#eef4ee}
+.nav .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 26px/1 "Barlow Condensed",sans-serif}
+.brand b{color:var(--lime);font-weight:700}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;color:#c9d6cd;font-weight:500;padding:8px 13px;border-radius:999px;white-space:nowrap}
+.links a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.links a.on{color:#0d2219;background:var(--lime)}
+.nav .btn{min-height:40px;padding:0 16px}
+@media(min-width:761px){.nav .in{flex-wrap:nowrap}}
+@media(max-width:1100px){.nav .btn{display:none}}
+@media(max-width:760px){.nav .in{gap:8px}.links{order:3;width:100%;margin:0 -4px}}
+</style>
+<nav class="nav"><div class="in">
+  <a class="brand" href="#top" aria-label="GolfLens home"><svg width="34" height="34" viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="lr" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7BE495"/><stop offset="1" stop-color="#D4F53C"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="#16301f"/><circle cx="50" cy="58" r="23" fill="#081009" stroke="url(#lr)" stroke-width="6"/><path d="M53,54 C59,44 66,37 76,32" fill="none" stroke="#D4F53C" stroke-width="5" stroke-linecap="round"/><circle cx="77.5" cy="31" r="4" fill="#fff"/><circle cx="50" cy="58" r="9" fill="#fff"/></svg><span>Golf<b>Lens</b></span></a>
+  <div class="links" id="tabs"><a href="#top">Overview</a><a href="#play">18 holes</a><a href="#screen">Big screen</a><a href="#how">How it works</a><a href="#numbers">My Bag</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <a class="btn" href="#get">Get GolfLens</a>
+</div></nav>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#f3f7f1;overflow:hidden}
+.scene{position:relative;height:clamp(560px,78vh,760px)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.htext{position:absolute;left:max(5vw,16px);top:clamp(36px,7vh,72px);max-width:min(560px,52%)}
+.hero h1{font-size:clamp(44px,5.4vw,76px)}
+.hero p.lead{margin-top:18px;font-size:19px;color:#d5e2d8;max-width:30em}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.ghost{color:#eef4ee;text-decoration:none;font-weight:600;border-bottom:2px solid rgba(212,245,60,.6);padding-bottom:2px}
+.read{position:absolute;right:max(5vw,16px);bottom:clamp(28px,6vh,56px);width:min(340px,40%);background:rgba(9,18,13,.86);border:1px solid rgba(212,245,60,.25);border-radius:22px;padding:18px 20px;backdrop-filter:blur(6px)}
+.read .club{display:flex;justify-content:space-between;color:#a9bcae;font-size:14px}
+.read .carry{font-size:76px;color:#fff;margin:4px 0 2px}.read .carry span{font-size:28px;color:var(--lime);margin-left:6px}
+.read .lbl{color:#a9bcae;font-size:14px}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
+.kv div{font-size:13px;color:#a9bcae}.kv .num{display:block;font-size:26px;color:#fff;white-space:nowrap}
+.flt{stroke-dasharray:6 12;animation:fly 2.8s ease-out 1 both}
+@keyframes fly{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@media(max-width:760px){.scene{height:auto;display:flex;flex-direction:column}.htext{position:relative;left:auto;top:auto;max-width:none;padding:28px 16px 0}.scene svg{position:relative;height:340px;order:2}.read{position:relative;right:auto;bottom:auto;width:auto;margin:0 16px 24px;order:3}}
+.eyebrow{display:block;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
+</style>
+<header class="hero" id="top">
+  <div class="scene">
+    <svg id="range" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-label="An evening driving range with a phone leaning on a water bottle behind a golf ball, and the ball's flight landing near the 150 metre flag"></svg>
+    <div class="htext">
+      <h1><span class="eyebrow">Golf launch monitor app for Android</span>Know your distances. Anywhere you swing.</h1>
+      <p class="lead">In the net in your garden, on any driving range, on the practice ground before a round: lean your Android phone behind the ball and GolfLens measures every shot. Ball speed, launch and carry for every club, spoken out loud a second later. Then play 18 holes with the same swing – and watch every shot fly on a tablet or a big screen. Nothing else to buy.</p>
+      <div class="row"><a class="btn" href="#get">Get GolfLens for Android</a><a class="ghost" href="#how">See how it works</a></div>
+    </div>
+    <aside class="read" aria-label="Example result">
+      <div class="club"><span>7-iron · example shot</span><span>spoken aloud</span></div>
+      <div class="num carry"><b id="carry" style="font-weight:700">146</b><span>m carry</span></div>
+      <div class="lbl">155 m total · 4 m right</div>
+      <div class="kv"><div><span class="num">53.6</span>m/s ball speed</div><div><span class="num">17.8°</span>launch</div><div><span class="num">6,900</span>rpm spin est.</div></div>
+    </aside>
+  </div>
+</header>
+
+<style>
+.facts{background:var(--sand)}
+.facts .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fact .num{font-size:44px;color:var(--fair)}
+.fact p{color:var(--mut);font-size:16px}
+@media(max-width:900px){.facts .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band facts" aria-label="Key facts"><div class="in">
+  <div class="fact"><div class="num">240 fps</div><p>Slow-motion video of the first metre of flight, analysed on the phone.</p></div>
+  <div class="fact"><div class="num">≈ 1 s</div><p>From strike to the number in your ear. Hit the next ball straight away.</p></div>
+  <div class="fact"><div class="num">67 kr</div><p>A month on the yearly plan. A dedicated launch monitor costs thousands of kroner.</p></div>
+  <div class="fact"><div class="num">On device</div><p>Your shots stay on your phone. No account, no ads, no tracking.</p></div>
+</div></section>
+
+
+<style>
+.show{background:var(--deep);color:#eef4ee}
+.show .blk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.show .blk+.blk{margin-top:clamp(56px,8vw,110px)}
+.show .blk.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.show .blk.flip .txt{order:2}
+.show .kick{display:inline-block;background:var(--lime);color:#0d2219;border-radius:999px;padding:4px 14px;font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px}
+.show h2{color:#fff}.show .txt>p{color:#c3d1c7;margin-top:14px}
+.show ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.show li{padding-left:30px;position:relative;color:#dfe8e1}.show li:before{content:"";position:absolute;left:0;top:.45em;width:16px;height:16px;border-radius:50%;background:var(--lime);box-shadow:inset 0 0 0 4px #1d3a2a}
+.show li b{color:#fff}
+.tv{position:relative;margin:0}
+.tv .scr{border:clamp(6px,1vw,12px) solid #050807;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px #2a3a31;overflow:hidden;background:#050807}
+.tv img{display:block;width:100%;height:auto}
+.tv:after{content:"";display:block;width:22%;height:12px;margin:0 auto;background:linear-gradient(#0c110e,#1c2620);border-radius:0 0 10px 10px}
+.tv figcaption{text-align:center;color:#9fb0a5;font-size:14px;margin-top:10px}
+.duo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:18px;align-items:end}
+.ph{border:6px solid #050807;border-radius:26px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.45),0 0 0 1px #2a3a31}
+.ph img{display:block;width:100%;height:auto}
+.screens{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.screens span{border:1px solid #2f4a3b;border-radius:999px;padding:6px 14px;color:#dfe8e1;font-size:15px}
+@media(max-width:900px){.show .blk,.show .blk.flip{grid-template-columns:minmax(0,1fr)}.show .blk.flip .txt{order:0}}
+</style>
+<section class="band show" id="play"><div class="in">
+  <div class="blk">
+    <div class="txt">
+      <span class="kick">Play 18 holes</span>
+      <h2>Your real swing. A full round on GolfLens Links.</h2>
+      <p>Switch from the driving range to a course with one tap. Eighteen different holes, par 72 – and every ball lands exactly where your measured carry, roll and direction take it.</p>
+      <ul>
+        <li><b>Real holes, real trouble:</b> fairways, rough, fairway bunkers, ponds, a creek and an island green.</li>
+        <li><b>The caddie talks to you:</b> the hole, the hazards and the distance to the pin before every shot – and GolfLens picks the club from your own numbers.</li>
+        <li><b>Chips and putts played for you</b> with real golfers' odds, so a round never stalls on the short game.</li>
+        <li><b>Hole in one?</b> It can happen. Confetti included.</li>
+        <li><b>Every round saved</b> with its scorecard. Stop after 9 holes or play all 18 – your call.</li>
+      </ul>
+    </div>
+    <figure class="tv"><div class="scr"><img src="live-hole-in-one.jpg" width="1600" height="900" loading="lazy" alt="GolfLens on a big screen: hole 11, a par 3 island green, with the ball in the cup, the words HOLE IN ONE and confetti"></div><figcaption>Hole 11, the island green – on the big screen</figcaption></figure>
+  </div>
+  <div class="blk flip" id="screen">
+    <div class="txt">
+      <span class="kick">Big screen</span>
+      <h2>Every shot, big, on a second screen.</h2>
+      <p>Turn on Big screen and open the address GolfLens shows in any web browser. No app to install on the other screen, no cables, no account. Your phone stays on the ground measuring – the big screen shows the show.</p>
+      <div class="screens"><span>Tablet</span><span>Laptop</span><span>A second phone</span><span>TV with a web browser</span></div>
+      <p class="muted" style="color:#9fb0a5;margin-top:10px">Surest on a tablet, a laptop or a second phone. Many smart TVs have a web browser too, but some are fiddly – otherwise show a tablet or laptop on the TV by casting, mirroring or an HDMI cable.</p>
+      <ul>
+        <li><b>The ball flight, full screen</b> – on the range or the hole you are playing, with the carry huge and your last shots along the bottom.</li>
+        <li><b>Control it from the other screen:</b> change club, switch between range and course, take a mulligan or delete a bad shot.</li>
+        <li><b>Works on the range too:</b> connect the other screen to your phone's hotspot. Nothing leaves your own network.</li>
+      </ul>
+    </div>
+    <div class="duo">
+      <figure class="tv"><div class="scr"><img src="live-course.jpg" width="1600" height="900" loading="lazy" alt="GolfLens on a big screen: a drive in flight on hole 5 with water on the right, the carry of 231 metres, the hole map and the shot history"></div></figure>
+      <div class="ph"><img src="live-phone.jpg" width="600" height="1333" loading="lazy" alt="The same live view on a phone held upright"></div>
+    </div>
+  </div>
+  <div class="blk" style="margin-top:clamp(56px,8vw,110px)">
+    <div class="txt">
+      <span class="kick">Driving range</span>
+      <h2>Range sessions that feel like a studio.</h2>
+      <p>Hit a bucket and watch each shot land among the distance flags, with apex, carry and total – and the last five shots underneath, so you see your spread as it happens.</p>
+    </div>
+    <figure class="tv"><div class="scr"><img src="live-range.jpg" width="1600" height="900" loading="lazy" alt="GolfLens range view on a big screen: a 7-iron flight with apex 28 metres, carry 152 metres and five 7-iron shots listed below"></div></figure>
+  </div>
+</div></section>
+
+<style>
+.how .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.step svg{display:block;width:100%;height:190px;background:#123222}
+.step div{padding:20px 22px 24px}.step p{color:var(--mut);margin-top:8px}
+.how .intro{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+.how .intro p{max-width:34em;color:var(--mut)}
+@media(max-width:900px){.how .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how"><div class="in">
+  <div class="intro"><h2>Set it down. Hit. Hear the number.</h2><p>Nothing to press between shots. GolfLens finds your ball, hears the strike and measures it while you tee up the next one.</p></div>
+  <figure class="setup-photo"><img src="setup-photo.jpg" width="1200" height="900" loading="lazy" alt="Phone lying sideways on the mat about 60 cm behind the ball and 20–30 cm to the side, leaning on a water bottle, lens pointing at the ball and the target"><figcaption><b>The whole setup.</b> Phone on its side about 60 cm behind the ball, 20–30 cm outside the line, lens towards the ball and the target. A water bottle holds it. No tripod needed.</figcaption></figure>
+<style>.setup-photo{margin:28px 0 8px;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line)}.setup-photo img{display:block;width:100%;height:auto}.setup-photo figcaption{padding:14px 18px 18px;color:var(--mut);font-size:16px}.setup-photo b{color:var(--ink,inherit)}</style>
+  <div class="grid">
+    <article class="step">
+      <svg viewBox="0 0 400 190" aria-hidden="true"><rect width="400" height="190" fill="#1d5234"/><path d="M0 108 L400 96 L400 190 L0 190Z" fill="#23603d"/><path d="M60 190 L170 104 L220 104 L130 190Z" fill="#d4f53c" opacity=".14"/><text x="66" y="182" fill="#d4f53c" font-family="Barlow" font-size="13" opacity=".9">target line</text><ellipse cx="190" cy="118" rx="12" ry="3" fill="#0f2f1d" opacity=".5"/><circle cx="190" cy="110" r="9" fill="#fff"/><g transform="translate(300 168) rotate(-9)"><ellipse cx="0" cy="5" rx="78" ry="7" fill="#0f2f1d" opacity=".55"/><rect x="26" y="-96" width="32" height="70" rx="9" fill="#bfe6f6"/><rect x="33" y="-108" width="18" height="14" rx="3" fill="#1f6f94"/><path d="M-70 0 L70 0 L62 -62 L-62 -62Z" fill="#0b0f0d"/><path d="M-64 -4 L64 -4 L57 -57 L-57 -57Z" fill="#1e5a35"/><path d="M-42 -4 L-18 -28 L24 -28 L52 -4Z" fill="#7be495" fill-opacity=".3" stroke="#9cf0a8"/><path d="M0 -4 L4 -52" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="1" cy="-14" r="4" fill="#fff"/><rect x="10" y="-54" width="42" height="10" rx="5" fill="#d4f53c"/></g></svg>
+      <div><h3>Lean the phone behind the ball</h3><p>Lying sideways (landscape) on its long edge, camera at the top, about 60 cm behind the ball and 20–30 cm to the far side of the line, angled down the target line. A shoe, a ball box or a water bottle holds it.</p></div>
+    </article>
+    <article class="step">
+      <svg viewBox="0 0 400 190" aria-hidden="true"><rect width="400" height="190" fill="#1d5234"/><path d="M0 128 L400 112 L400 190 L0 190Z" fill="#23603d"/><rect x="150" y="40" width="9" height="130" rx="4" transform="rotate(24 154 170)" fill="#c9d1cc"/><path d="M186 160 l34 -8 l4 16 l-38 6z" fill="#e8ecea"/><circle cx="248" cy="150" r="11" fill="#fff"/><g stroke="#d4f53c" stroke-width="3" stroke-linecap="round" fill="none"><path d="M266 132 q10 -6 18 -2"/><path d="M270 120 q16 -10 30 -2"/><path d="M274 108 q22 -14 42 -2"/></g></svg>
+      <div><h3>Hit as you always do</h3><p>It says “Ball detected” when your ball sits in the green area. The microphone catches the strike and only your own ball counts, not the bay next to you.</p></div>
+    </article>
+    <article class="step">
+      <svg viewBox="0 0 400 190" aria-hidden="true"><rect width="400" height="190" fill="#1d5234"/><path d="M0 136 L400 120 L400 190 L0 190Z" fill="#23603d"/><path d="M40 150 Q190 -20 350 120" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="350" cy="120" r="7" fill="#fff"/><rect x="232" y="22" width="132" height="54" rx="12" fill="#081009" stroke="#d4f53c" stroke-opacity=".5"/><text x="248" y="62" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="34">146</text><text x="306" y="62" fill="#d4f53c" font-family="Barlow Condensed" font-weight="700" font-size="18">m carry</text></svg>
+      <div><h3>Hear the number</h3><p>About a second later the carry is spoken, or “Not measured” if the camera could not see the ball well enough. It never guesses.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.where{background:var(--sand)}
+.where .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:30px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pl svg{display:block;width:100%;height:150px}
+.pl div{padding:16px 18px 20px}.pl h3{font-size:22px}.pl p{color:var(--mut);font-size:16px;margin-top:6px}
+@media(max-width:1000px){.where .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.where .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band where" id="where"><div class="in">
+  <h2>The range in your pocket, wherever you practise.</h2>
+  <div class="grid">
+    <article class="pl"><svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#cfe6d6"/><rect y="110" width="300" height="40" fill="#5fa86e"/><path d="M40 112 L60 20 L250 20 L270 112" fill="none" stroke="#2b3d33" stroke-width="4"/><path d="M60 20 L250 20 L230 110 L80 110Z" fill="#2b3d33" opacity=".12"/><g stroke="#2b3d33" stroke-width="1" opacity=".35"></g><path d="M80 110 L230 110" stroke="#2b3d33" stroke-width="3"/><circle cx="155" cy="62" r="26" fill="none" stroke="#d4f53c" stroke-width="5"/><circle cx="150" cy="132" r="6" fill="#fff"/><rect x="28" y="40" width="18" height="70" fill="#e9dcc0"/><path d="M20 40 L37 22 L54 40Z" fill="#b5553c"/></svg><div><h3>Garden net</h3><p>Real numbers into a net at home. Ten minutes before dinner is a proper session.</p></div></article>
+    <article class="pl"><svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#1f4a36"/><rect y="78" width="300" height="72" fill="#2f7a45"/><path d="M0 78 Q75 66 150 74 T300 70 L300 80 L0 82Z" fill="#174430"/><g fill="#fff"><rect x="96" y="44" width="3" height="36"/><rect x="186" y="50" width="3" height="28"/></g><path d="M99 44 l18 5 -18 5z M189 50 l14 4 -14 4z" fill="#d4f53c"/><path d="M30 150 L80 96 L130 150" fill="#3b8a55"/><path d="M60 140 Q150 0 236 82" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/></svg><div><h3>Any driving range</h3><p>No screens or radar in the bays? Bring your own numbers to every range.</p></div></article>
+    <article class="pl"><svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#2c3a44"/><rect x="20" y="18" width="260" height="96" rx="4" fill="#3a4b57"/><path d="M20 18 L280 18 L250 114 L50 114Z" fill="#455866"/><rect y="114" width="300" height="36" fill="#4f7d5c"/><rect x="236" y="30" width="30" height="40" rx="3" fill="#cfe9f7" opacity=".7"/><path d="M60 114 L240 114 L240 40 L60 40Z" fill="none" stroke="#1b252c" stroke-width="3"/><circle cx="150" cy="78" r="22" fill="none" stroke="#d4f53c" stroke-width="4"/><circle cx="150" cy="134" r="6" fill="#fff"/><g fill="#fff" opacity=".8"><circle cx="40" cy="12" r="2"/><circle cx="90" cy="8" r="1.6"/><circle cx="200" cy="10" r="2"/></g></svg><div><h3>Winter in the garage</h3><p>Keep your swing and your distances through the dark months, indoors with good light.</p></div></article>
+    <article class="pl"><svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#bfe3c8"/><path d="M0 92 Q80 70 170 86 T300 80 L300 150 L0 150Z" fill="#4c9a5c"/><path d="M170 96 Q220 86 270 96 Q230 110 170 96Z" fill="#7ccb7a"/><rect x="226" y="40" width="3" height="56" fill="#fff"/><path d="M229 40 l22 7 -22 7z" fill="#d34a3a"/><path d="M20 150 L70 104 L120 150Z" fill="#e9dcc0"/><circle cx="64" cy="124" r="6" fill="#fff"/></svg><div><h3>Before your round</h3><p>Warm up on the practice ground and know what each club is doing today.</p></div></article>
+  </div>
+</div></section>
+
+<style>
+.nums{background:var(--deep);color:#eef4ee}
+.nums .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.nums p.sub{color:#b9c9bd;margin-top:14px;max-width:32em}
+.tier{margin-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.tier div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.tier b{font-family:"Barlow Condensed",sans-serif;font-size:22px;color:var(--lime)}
+.tier span{color:#dbe6de}
+.bag{background:#11291d;border-radius:24px;padding:24px clamp(18px,3vw,30px)}
+.bag h3{color:#fff}.bag .note{color:#a9bcae;font-size:14px;margin-top:4px}
+.bars{margin-top:18px;display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:3.6em minmax(0,1fr) 4.2em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:0 11px 11px 0;background:linear-gradient(90deg,#2f7d4a,#7be495);position:relative}
+.bar i::after{content:"";position:absolute;right:6px;top:5px;width:12px;height:12px;border-radius:50%;background:#fff}
+.bar .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:#fff;font-weight:600}
+.bar .c{color:#c9d6cd}
+.acc{margin-top:22px;padding:16px 18px;border-radius:16px;background:rgba(212,245,60,.08);border:1px solid rgba(212,245,60,.25);color:#e6eedf;font-size:16px}
+@media(max-width:900px){.nums .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band nums" id="numbers"><div class="in">
+  <div>
+    <h2>Know your carry for every club.</h2>
+    <p class="sub">Every shot lands in your bag. After a few sessions you see real gapping: how far each club carries, how much it varies, and where the holes in your set are.</p>
+    <div class="tier">
+      <div><b>Measured</b><span>Ball speed, launch angle and start direction, from the video.</span></div>
+      <div><b>Calculated</b><span>Carry, total, peak height and landing angle, from a physics-based ball-flight model with temperature and altitude.</span></div>
+      <div><b>Estimated</b><span>Spin, from the club, ball speed and launch. Club path and face angle are not measured.</span></div>
+    </div>
+    <p class="acc">In our tests ball speed was on average within about 2 % and typically within ±5–8 % per shot; launch angle within about ±2°. A shot it can't measure well is reported as not measured instead of a made-up number.</p>
+  </div>
+  <div class="bag">
+    <h3>My Bag</h3>
+    <p class="note">Sample bag, average carry in metres</p>
+    <div class="bars" id="bars"></div>
+  </div>
+</div></section>
+
+<style>
+.feat .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 32px}
+.feat h2{grid-column:1/-1;margin-bottom:8px}
+.f h3{font-size:22px}.f p{color:var(--mut);margin-top:6px;font-size:16px}
+.f svg{width:40px;height:40px;margin-bottom:8px}
+@media(max-width:900px){.feat .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feat .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band feat" id="features"><div class="in">
+  <h2>Built for the range, the net and the garden.</h2>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M13 20h4l3-7 4 14 3-7h3" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><h3>Hands-free</h3><p>Results are spoken as you play: carry only, or carry, speed and launch. Beeps if you prefer.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><rect x="11" y="12" width="18" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M15 17h10M15 21h10M15 25h6" stroke="#fff" stroke-width="2"/></svg><h3>Session summary</h3><p>Averages and spread per club after every session, plus your full history.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M12 27V13l14 4-14 4" fill="#fff"/><path d="M12 27h16" stroke="#fff" stroke-width="2.4"/></svg><h3>Scorecards</h3><p>Keep score on the course with stroke play or Stableford, handicap strokes included.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M13 23l5 5 9-14" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Guided setup</h3><p>Put a ball down and the app tells you, on screen and by voice, whether the phone should move.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M14 22l6 6 6-6M20 12v15" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Your data, exported</h3><p>Every shot to CSV for Excel or Google Sheets with Pro, in metres and yards. Backup and restore on any phone.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M20 10a10 10 0 1 0 0.1 0" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M20 14v7l4 3" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Metres or yards</h3><p>m/s or mph, left- or right-handed, with temperature and altitude in the flight model.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M15 29V11l11 4-11 4" fill="#fff"/><ellipse cx="20" cy="29" rx="8" ry="2.2" fill="none" stroke="#fff" stroke-width="2"/></svg><h3>Play 18 holes</h3><p>18 holes, par 72, each with its own bunkers, water and green – from your garden or the range. See where every shot lands, how close you got to the pin, and chase a hole in one. GolfLens suggests a club from your own numbers, plays out chips and putts with real odds and keeps every scorecard.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M10 27C15 10 25 10 30 22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="30" cy="23" r="2.4" fill="#fff"/></svg><h3>Watch every shot fly</h3><p>Tap any shot in your history and watch it fly on a driving range, seen from where you stand, with apex, carry, roll and how far offline. Share it as a picture with one tap.</p></div>
+  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><rect x="10" y="12" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M16 29h8M20 25v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Big screen</h3><p>Show every shot big – with its ball flight – and steer the session from a tablet, a laptop or a second phone – over your Wi-Fi or the phone's hotspot. No app needed on the other screen, just a browser.</p></div>
+</div></section>
+
+<style>
+.price{background:var(--sand)}
+.price .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:32px;align-items:stretch}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:20px;align-items:center;margin-top:24px;padding:22px 26px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.vs .big{font-size:clamp(30px,3.6vw,44px);margin:2px 0}.vs .lime{color:var(--fair)}.vs .arrow{font-size:34px;color:var(--fair)}
+@media(max-width:700px){.vs{grid-template-columns:minmax(0,1fr)}.vs .arrow{display:none}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
+.plan.best{background:var(--deep);color:#eef4ee;border-color:var(--deep)}
+.plan .amt{font-size:56px}.plan .amt small{font-size:22px;font-weight:600;margin-left:4px;color:var(--mut)}
+.plan.best .amt small,.plan.best .muted{color:#b9c9bd}
+.plan .tag{align-self:flex-start;background:var(--lime);color:#0d2219;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600}
+.plan ul{margin:6px 0 0;padding-left:20px}.plan li{margin:4px 0}
+.muted{color:var(--mut);font-size:15px}
+@media(max-width:900px){.price .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band price" id="pricing"><div class="in">
+  <h2>Start free. Go Pro when you're hooked.</h2>
+  <div class="vs">
+    <div><span class="muted">A dedicated launch monitor</span><div class="num big">3,000–100,000+ kr</div><span class="muted">plus a device to charge, carry and pair</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div><span class="muted">GolfLens Pro</span><div class="num big lime">799 kr a year</div><span class="muted">on the phone already in your pocket</span></div>
+  </div>
+  <div class="grid">
+    <div class="plan"><h3>Free</h3><div class="num amt">0 kr</div><ul><li>10 measured shots every day</li><li>Every club, every number, spoken aloud</li><li>The big screen on a tablet, laptop or phone</li><li>Your latest shot, and scorecards</li></ul><p class="muted">Enough to check that it works with your phone and setup.</p></div>
+    <div class="plan best"><span class="tag">7 days free</span><h3>Pro yearly</h3><div class="num amt">799 kr<small>/ year</small></div><ul><li>Unlimited shots – enough for full rounds on GolfLens Links</li><li>Full history, session summaries and My Bag gapping</li><li>CSV export for Excel and Sheets</li><li>About 67 kr a month, save 33 %</li></ul><p class="muted">Cancel any time in Google Play before the trial ends and you pay nothing.</p></div>
+    <div class="plan"><span class="tag">7 days free</span><h3>Pro monthly</h3><div class="num amt">99 kr<small>/ month</small></div><ul><li>Unlimited shots – play all 18 holes</li><li>My Bag, full history, CSV export</li><li>Cancel any time</li></ul><p class="muted">Billed through Google Play. Prices in your own currency in the Play Store.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--fair);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:8px}
+@media(max-width:900px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq" id="faq"><div class="in">
+  <div><h2>Questions golfers ask.</h2><p class="muted" style="margin-top:14px">Something else? Write to golflens.support@gmail.com.</p></div>
+  <div>
+    <details open><summary>Is GolfLens a golf launch monitor app for Android?</summary><p>Yes. GolfLens turns an Android phone into a golf launch monitor. The phone lies behind the ball, films the shot in slow motion at 240 frames per second and measures ball speed, launch angle and start direction. Carry, total and peak height are calculated from a ball-flight model. There is no extra device to buy.</p></details>
+    <details><summary>What does GolfLens cost?</summary><p>The free version measures 10 shots every day with every number. GolfLens Pro costs 99 kr a month or 799 kr a year in Norway, with a 7-day free trial for new subscribers, billed through Google Play in your own currency.</p></details>
+    <details><summary>Which phones does it work on?</summary><p>An Android phone that can film slow motion at 240 frames per second in an app (Android 9 or newer). It is tested on Samsung Galaxy S23 and S26 Ultra. The first time you open it, GolfLens checks your camera and tells you plainly whether your phone can do it. After that, the free version measures 10 shots every day, with every number, so you can try it properly on your own phone and setup before you buy anything.</p></details>
+    <details><summary>Do I need a tripod?</summary><p>No. Stand the phone in landscape on its long edge, camera at the top, and lean it on a shoe, a ball box or a water bottle. The lens should be about 6 to 10 cm above the ground.</p></details>
+    <details><summary>Indoors, into a net?</summary><p>Yes, with good light. Daylight is best; strong LED light works. Flickering fluorescent tubes don't, because they flicker at 240 fps.</p></details>
+    <details><summary>Is spin measured?</summary><p>No. Spin is estimated from the club, ball speed and launch. Ball speed and launch are what decide most of the carry, and those are measured.</p></details>
+    <details><summary>Plastic or foam practice balls?</summary><p>Supported in beta. Speed and launch are measured, but the real-ball distance is an estimate. Use real golf balls for numbers you can trust.</p></details>
+    <details><summary>How do I show my shots on a tablet, laptop or TV?</summary><p>Surest on a tablet, a laptop or a second phone. A smart TV works if it has a web browser; if it doesn't, show a tablet or laptop on the TV by casting, mirroring or an HDMI cable.<br><b>1.</b> In GolfLens: tap Big screen on the home screen and switch it On.<br><b>2.</b> Open the camera. The address appears at the top right, for example 192.168.1.20:8765.<br><b>3.</b> Put the other screen on the same Wi-Fi as the phone. On the range, turn on the phone's hotspot and connect the other screen to it.<br><b>4.</b> Open the address in the other screen's web browser, with :8765 at the end – or send it the link from GolfLens.<br><b>5.</b> If the browser asks to allow access to devices on your local network ("nearby devices"), tap Allow. Tapped Block? Tap the icon left of the address → Site settings → Local network access → Allow, and reload.<br><b>6.</b> Hit. Every shot shows up there within a second, with the ball flight playing full screen and your shot history along the bottom.<br><b>7.</b> Tap ☰ on the big screen to change club, switch between range and course, take a mulligan or delete a bad shot. It asks once for the 4-digit code shown on the phone.<br>Nothing shows? Guest and hotel Wi-Fi often keep devices apart – use the hotspot. Turn off VPN. The page works while the GolfLens camera is open. Nothing is sent to the internet.</p></details>
+    <details><summary>How does a round on GolfLens Links play?</summary><p>GolfLens Links has 18 holes, each with its own fairway, rough, bunkers, water and green. You hit real shots, and the ball lands where your carry, roll and direction take it: a ball that lands in a bunker stays there, water and out of bounds cost a penalty stroke, the rough takes 15 % off the next shot and a fairway bunker 25 %. The camera measures full shots, not chips and putts, so around the green they are played out with real golfers' odds: short putts usually drop, long ones can take three, a chip from off the green can get up and down – and a shot that stops right by the pin can go in. Yes, a hole in one is possible. Every round is saved under History → Course rounds with its scorecard – and you can end a round any time (after 9 holes, say) from the scorecard or the big screen's menu and keep the score.</p></details>
+    <details><summary>What happens to my data?</summary><p>Shots, videos and settings stay on your phone. There is no account and nothing is uploaded. Backups and problem reports only leave the phone when you send them yourself.</p></details>
+  </div>
+</div></section>
+
+<style>
+.comm{background:var(--sand)}
+.comm .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.comm p.sub{color:var(--mut);margin-top:12px;max-width:32em}
+.chans{display:grid;gap:14px}
+.chan{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.chan:hover{border-color:var(--fair)}
+.chan .ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.chan b{display:block;font-size:18px}.chan span{color:var(--mut);font-size:15px}
+.chan .go{margin-left:auto;font-weight:600;color:var(--fair);white-space:nowrap}
+.chan.soon{pointer-events:none}.chan.soon .go{color:var(--mut)}
+@media(max-width:900px){.comm .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.chan{padding:14px}.chan .go{white-space:normal;text-align:right;max-width:5.5em;font-size:14px}}
+</style>
+<section class="band comm" id="community"><div class="in">
+  <div><h2>Talk golf with other GolfLens players.</h2><p class="sub">Compare numbers, share your setup, ask for help and tell us what to build next. The forum is where new features are decided, and where testers hear first.</p></div>
+  <div class="chans">
+    <a class="chan" id="lnk-discord" href="https://discord.gg/vmcWFea8q" target="_blank" rel="noopener"><span class="ic" style="background:#5865f2"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="#fff"/><circle cx="9" cy="11" r="1.4" fill="#5865f2"/><circle cx="15" cy="11" r="1.4" fill="#5865f2"/></svg></span><span><b>Discord forum</b><span>Setup help, bug reports, feature ideas, your best numbers</span></span><span class="go">Join</span></a>
+    <a class="chan" href="mailto:golflens.support@gmail.com"><span class="ic" style="background:var(--fair)"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="#fff"/><path d="M3 7l9 6 9-6" fill="none" stroke="#3b8a55" stroke-width="2"/></svg></span><span><b>E-mail support</b><span>golflens.support@gmail.com</span></span><span class="go">Write</span></a>
+  </div>
+</div></section>
+
+<style>
+.cta{background:var(--deep);color:#eef4ee;text-align:left}
+.cta .in{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cta p{color:#b9c9bd;margin-top:10px;max-width:34em}.cta p a{color:var(--lime)}
+.play{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;border:1px solid #5d6b62;border-radius:12px;padding:10px 18px;text-decoration:none;min-height:56px}
+.play small{display:block;font-size:12px;color:#c9d1cc;line-height:1.1}.play strong{font-size:20px;line-height:1.1}
+.ft{background:#081510;color:#9fb0a5;font-size:15px}
+.ft .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.ft a{color:#d6e1d9;text-decoration:none;margin-right:18px}.ft a:hover{color:#fff}
+</style>
+<section class="band cta" id="get"><div class="in">
+  <div><h2>Find out how far you really hit it.</h2><p>Built in Norway by a golfer who wanted real numbers on every range – and a round of golf on the big screen on a rainy evening. GolfLens is in an open test on Google Play right now: join the tester group with the Google account on your Android phone, tap <b>Become a tester</b>, and install it from Google Play.</p>
+  <p class="sub" style="margin-top:12px">1. <a href="https://groups.google.com/g/golflens-testers" target="_blank" rel="noopener">Join the tester group</a> · 2. <a href="https://play.google.com/apps/testing/no.golflens" target="_blank" rel="noopener">Become a tester</a> · 3. Install from Google Play</p></div>
+  <a class="play" href="https://play.google.com/store/apps/details?id=no.golflens" target="_blank" rel="noopener"><svg width="28" height="30" viewBox="0 0 28 30" aria-hidden="true"><path d="M2 1l15 14L2 29c-.6-.3-1-1-1-1.8V2.8C1 2 1.4 1.3 2 1z" fill="#2fd3a1"/><path d="M17 15l4.6-4.4 5 2.8c1.4.8 1.4 2.4 0 3.2l-5 2.8z" fill="#ffd02f"/><path d="M2 1c.5-.3 1.2-.3 1.9.1l17.7 9.5L17 15z" fill="#4aa8ff"/><path d="M2 29l15-14 4.6 4.4-17.7 9.5c-.7.4-1.4.4-1.9.1z" fill="#ff4f5e"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+</div></section>
+<footer class="band ft"><div class="in">
+  <div>© 2026 GolfLens · golflens.support@gmail.com</div>
+  <div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM" target="_blank" rel="noopener">YouTube</a><a href="https://discord.gg/vmcWFea8q" target="_blank" rel="noopener">Discord</a><a href="mailto:golflens.support@gmail.com">Contact</a></div>
+</div></footer>
+
+<script>
+{
+// Community links: paste the invite links here when the Discord server and Facebook group exist
+const LINKS={discord:"https://discord.gg/vmcWFea8q",facebook:""};
+const cv=document.getElementById('carry');
+if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const t0=performance.now()+1600;const tick=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1100));cv.textContent=Math.round(146*(1-(1-k)**3));if(k<1)requestAnimationFrame(tick)};cv.textContent='0';requestAnimationFrame(tick)}
+const tabs=[...document.querySelectorAll('#tabs a')];
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id));const on=tabs.find(t=>t.classList.contains('on'));if(on&&on.parentElement.scrollWidth>on.parentElement.clientWidth)on.parentElement.scrollTo({left:on.offsetLeft-40,behavior:'smooth'})}},{rootMargin:'-45% 0px -50% 0px'});
+tabs.forEach(t=>{const el=document.querySelector(t.getAttribute('href'));if(el)spy.observe(el)});
+for(const k in LINKS){const a=document.getElementById('lnk-'+k);if(!a)continue;if(LINKS[k]){a.href=LINKS[k];a.target='_blank';a.rel='noopener'}else{a.classList.add('soon');a.removeAttribute('href');a.querySelector('.go').textContent='Opens at launch'}}
+const bag=[["Dr",205],["5W",172],["4H",160],["6i",145],["7i",135],["8i",124],["9i",112],["PW",100]];
+const max=220;
+document.getElementById('bars').innerHTML=bag.map(([c,v])=>`<div class="bar"><span class="c">${c}</span><i style="width:${(v/max*100).toFixed(1)}%"></i><span class="v">${v} m</span></div>`).join('');
+
+const svg=document.getElementById('range');
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+const W=1600,H=900,hz=560;
+let o=`<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2219"/><stop offset=".62" stop-color="#1f4a36"/><stop offset="1" stop-color="#c9b36b"/></linearGradient>
+<linearGradient id="turf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c6e45"/><stop offset="1" stop-color="#174a2c"/></linearGradient>
+<linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fd8f2"/><stop offset=".5" stop-color="#e5f6ff"/><stop offset="1" stop-color="#6fb7d9"/></linearGradient>
+<radialGradient id="glow" cx=".72" cy=".62" r=".5"><stop offset="0" stop-color="#f4e7a6" stop-opacity=".55"/><stop offset="1" stop-color="#f4e7a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="${W}" height="${H}" fill="url(#sky)"/><rect width="${W}" height="${H}" fill="url(#glow)"/>`;
+// far tree lines, three layers
+[[hz-70,'#123826',.0],[hz-44,'#174430',.35],[hz-20,'#1c5136',.7]].forEach(([y,col,k],li)=>{
+  let d=`M0 ${y+40}`;for(let x=0;x<=W;x+=18){d+=` L${x} ${y-rnd()*30-(li==0?12:0)}`}d+=` L${W} ${hz+10} L0 ${hz+10}Z`;o+=`<path d="${d}" fill="${col}"/>`;});
+// fairway with mown stripes converging to a vanishing point
+const vx=1150,vy=hz-40;o+=`<path d="M0 ${hz} L${W} ${hz} L${W} ${H} L0 ${H}Z" fill="url(#turf)"/>`;
+for(let i=-10;i<14;i+=2){const x1=i*160,x2=(i+1)*160;o+=`<path d="M${vx+(x1-vx)*0.04} ${hz} L${vx+(x2-vx)*0.04} ${hz} L${x2*1.6-300} ${H} L${x1*1.6-300} ${H}Z" fill="#3b8a55" opacity=".35"/>`;}
+// distance flags with their sign boards
+[[1240,hz+8,.55,'200'],[1080,hz+22,.75,'150'],[860,hz+48,1.0,'100']].forEach(([x,y,k,t])=>{
+  o+=`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-3" y="-120" width="6" height="120" fill="#e9eee9"/><path d="M3 -120 L62 -104 L3 -88Z" fill="${t=='150'?'#d4f53c':'#ffffff'}"/><ellipse cx="0" cy="2" rx="40" ry="8" fill="#123d25" opacity=".6"/></g>`;});
+// landing balls scattered near 150
+for(let i=0;i<9;i++)o+=`<circle cx="${1000+rnd()*190}" cy="${hz+30+rnd()*40}" r="${2.5+rnd()*2}" fill="#f4f6f2" opacity=".85"/>`;
+// mat, ball, and the phone: landscape, ~60 cm behind the ball on the far side of the line, leaning back on a bottle
+o+=`<path d="M560 ${H-150} L1180 ${H-160} L1300 ${H} L440 ${H}Z" fill="#2f7a45"/><path d="M560 ${H-150} L1180 ${H-160} L1300 ${H} L440 ${H}Z" fill="#000" opacity=".12"/>`;
+o+=`<ellipse cx="790" cy="${H-170}" rx="22" ry="5" fill="#0d2a19" opacity=".6"/><circle cx="790" cy="${H-185}" r="17" fill="#fff"/><circle cx="785" cy="${H-190}" r="5" fill="#fff"/><circle cx="795" cy="${H-180}" r="12" fill="#d9e0dc" opacity=".35"/>`;
+o+=`<g transform="translate(975 ${H-60}) rotate(-9) scale(1.35)"><ellipse cx="0" cy="8" rx="130" ry="12" fill="#0d2a19" opacity=".55"/>
+<g transform="translate(78 -54)"><rect x="-26" y="-62" width="52" height="110" rx="14" fill="url(#bottle)" opacity=".95"/><rect x="-15" y="-82" width="30" height="24" rx="5" fill="#1f6f94"/></g>
+<path d="M-114 0 L114 0 L102 -102 L-102 -102Z" fill="#0b0f0d"/>
+<clipPath id="scr"><path d="M-106 -6 L106 -6 L95 -96 L-95 -96Z"/></clipPath>
+<g clip-path="url(#scr)"><rect x="-110" y="-100" width="220" height="100" fill="#1e5a35"/><rect x="-110" y="-100" width="220" height="38" fill="#2d5a44"/><path d="M-110 -62 L110 -62" stroke="#173f27" stroke-width="3"/>
+<path d="M-70 -6 L-30 -44 L40 -44 L86 -6Z" fill="#7be495" fill-opacity=".28" stroke="#9cf0a8" stroke-width="1.5"/>
+<path d="M-2 -6 L6 -62" stroke="#fff" stroke-width="2" stroke-dasharray="4 3"/><circle cx="6" cy="-64" r="4" fill="#d4f53c"/>
+<circle cx="2" cy="-22" r="6" fill="#fff"/><circle cx="2" cy="-22" r="9" fill="none" stroke="#d4f53c" stroke-width="1.5"/>
+<rect x="-84" y="-90" width="60" height="13" rx="6.5" fill="#0b0f0d" opacity=".8"/><text x="-54" y="-80.5" fill="#fff" font-family="Barlow, sans-serif" font-size="9" font-weight="600" text-anchor="middle">240 FPS · READY</text>
+<rect x="18" y="-92" width="68" height="15" rx="7.5" fill="#d4f53c"/><text x="52" y="-81.5" fill="#0d2219" font-family="Barlow, sans-serif" font-size="10" font-weight="700" text-anchor="middle">Ball detected</text></g>
+<path d="M-102 -102 L102 -102" stroke="#33463c" stroke-width="2"/></g>`;
+// flight arc from the ball to the 150 flag
+o+=`<path class="flt" d="M790 ${H-185} C820 160 1010 100 1110 ${hz+40}" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>`;
+o+=`<circle cx="1110" cy="${hz+40}" r="9" fill="#d4f53c"/>`;
+svg.innerHTML=o;
+}
+</script>
+</body>
+</html>
