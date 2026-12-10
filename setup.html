@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setup guide – GolfLens golf launch monitor for Android (no tripod)</title>
+<meta name="description" content="How to set up GolfLens, the golf launch monitor app for Android: no tripod – lay the phone low behind the ball, leaning on a water bottle. Placement, light, phones, safety and fixes for 'Not measured'.">
+<link rel="canonical" href="https://golflens.no/setup.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="GolfLens setup guide – no tripod, set up in a minute">
+<meta property="og:description" content="Lay your Android phone low behind the ball, leaning on a water bottle, and GolfLens measures every shot. The full guide.">
+<meta property="og:image" content="https://golflens.no/setup-photo.jpg">
+<meta name="theme-color" content="#0d2219">
+<style>
+:root{--deep:#0d2219;--fair:#2e7d4f;--lime:#d4f53c;--ink:#14231b;--mut:#5d6f64;--sand:#f4efe2;--card:#fff;--line:#dfe6df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fbfaf6;line-height:1.6;font-size:17px}
+a{color:var(--fair)}
+.top{background:var(--deep);color:#eef4ee}
+.top .in{max-width:1080px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:20px}.brand b{color:var(--lime)}
+.top nav a{color:#cfe0d3;text-decoration:none;margin-left:18px;font-size:15px}.top nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--lime);color:#0d2219;font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px}
+.hero{background:linear-gradient(180deg,var(--deep),#17402c);color:#f3f7f1}
+.hero .in{max-width:1080px;margin:0 auto;padding:46px 22px 54px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:block;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:0}
+.hero p{color:#d5e2d8;font-size:19px;max-width:30em}
+.hero img{width:100%;max-height:480px;object-fit:cover;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.need{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.need li{background:rgba(212,245,60,.14);border:1px solid rgba(212,245,60,.45);border-radius:999px;padding:6px 14px;font-size:15px}
+main .in{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:54px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 10px}
+h3{margin:0 0 6px;font-size:20px}
+.lead{color:var(--mut);max-width:42em;margin:0 0 26px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.step .n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--lime);font-weight:800;margin-bottom:10px}
+.step p{color:var(--mut);margin:6px 0 0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+figure{margin:0}figure img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}figcaption{color:var(--mut);font-size:14px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.box ul{margin:8px 0 0;padding-left:20px}.box li{margin:4px 0}
+.ok{border-left:5px solid #4caf50}.no{border-left:5px solid #e0614f}
+.warn{background:#fff6e6;border:1px solid #f0d49a;border-radius:20px;padding:22px}
+.fix{display:grid;gap:12px}
+.fix details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.fix summary{font-weight:700;cursor:pointer}
+.fix p{color:var(--mut);margin:8px 0 2px}
+.cta{background:var(--deep);color:#eef4ee;text-align:center;border:0}
+.cta p{color:#cfe0d3}
+footer{background:#0a1a13;color:#9fb0a5;font-size:14px}
+footer .in{max-width:1080px;margin:0 auto;padding:26px 22px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{color:#cfe0d3;margin-right:16px}
+@media(max-width:860px){.hero .in,.duo,.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.top nav a.hide{display:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Set up GolfLens – a golf launch monitor on your Android phone, no tripod","description":"Lay the phone low behind the ball, leaning on a water bottle, and GolfLens measures ball speed, launch and carry for every shot.","totalTime":"PT1M","supply":[{"@type":"HowToSupply","name":"An Android phone that films 240 fps slow motion"},{"@type":"HowToSupply","name":"A water bottle, a shoe or a ball box to lean the phone on"},{"@type":"HowToSupply","name":"Golf balls"}],"step":[{"@type":"HowToStep","name":"Phone behind the ball, at an angle","text":"Place the phone about 60 cm behind the ball (50–80 cm) and 20–30 cm to the far side from you, outside the target line, so the club never passes over it."},{"@type":"HowToStep","name":"Low and pointing down the line","text":"Stand the phone in landscape on its long edge with the camera at the top, leaning on a water bottle, a shoe or a ball box, so the lens is 6–10 cm above the ground. Point it at the target, tilted slightly up."},{"@type":"HowToStep","name":"Aim and place the ball","text":"Drag the target marker onto your target, put a ball down and follow the voice: GolfLens tells you where the phone should go and says Good when it is right. Then hit."}]}</script>
+</head><body>
+<header class="top"><div class="in">
+  <a class="brand" href="./">Golf<b>Lens</b></a>
+  <nav><a href="./#shotcam" class="hide">Shot camera</a><a href="./#play" class="hide">18 holes</a><a href="./#pricing" class="hide">Pricing</a><a href="./#faq">FAQ</a> <a class="btn" href="./#get" style="margin-left:18px">Get GolfLens</a></nav>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <span class="eyebrow">Setup guide</span>
+    <h1>No tripod. Set up in a minute.</h1>
+    <p>GolfLens measures your shots with the phone lying low behind the ball – leaning on a water bottle, a shoe or a ball box. Nothing to carry, nothing to set up high.</p>
+    <ul class="need"><li>An Android phone that films 240 fps</li><li>A water bottle or a shoe</li><li>Golf balls</li><li>Good light</li></ul>
+  </div>
+  <img src="setup-photo.jpg" width="1200" height="900" alt="An Android phone lying sideways on the mat about 60 cm behind the ball and 20–30 cm to the side, leaning on a water bottle, lens pointing at the ball and the target">
+</div></div>
+
+<main>
+<section><div class="in">
+  <h2>Three steps</h2>
+  <p class="lead">The camera screen guides you – by voice too – so you can set it up with a ball in your hand.</p>
+  <div class="steps">
+    <div class="step"><span class="n">1</span><h3>Behind the ball, at an angle</h3><p>About <b>60 cm behind the ball</b> (50–80 cm) and <b>20–30 cm to the far side</b> from you, outside the target line – so the club never passes over the phone. Closer than 50 cm, the ball leaves the picture too soon with woods and driver.</p></div>
+    <div class="step"><span class="n">2</span><h3>Low, pointing down the line</h3><p>Landscape, standing on its long edge with the <b>camera at the top</b>, leaning on a water bottle, a shoe or a ball box. The lens should be <b>6–10 cm above the ground</b> – lower is fine, higher is worse. Point it at the target, tilted slightly up.</p></div>
+    <div class="step"><span class="n">3</span><h3>Aim, place the ball, hit</h3><p>Drag the target marker onto your flag or the dot on your net. Put a ball down: GolfLens tells you if the phone should go closer, further back or to the side, and says <b>“Good”</b> when it is right. Any spot in the green area measures the same.</p></div>
+  </div>
+  <div class="duo">
+    <figure><img src="img/setup-annotated.jpg" loading="lazy" alt="The setup with the distances marked: about 60 cm behind the ball and 20–30 cm outside the target line"><figcaption>The distances that matter</figcaption></figure>
+    <figure><img src="img/setup-from-above.jpg" loading="lazy" alt="The same setup seen from above: the ball, the target line and the phone behind and to the side"><figcaption>Seen from above – the phone stays out of the club's path</figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <h2>Light and background</h2>
+  <p class="lead">The camera films at 240 frames per second, so it needs light to see a sharp ball.</p>
+  <div class="grid2">
+    <div class="box ok"><h3>Works well</h3><ul><li>Daylight – outdoors on the range, in the garden, on the practice ground</li><li>Strong LED light indoors</li><li>A dark or green background behind the ball – turf, a net, a hedge</li><li>A range mat: on a thick mat, put the phone on the mat too, or raise it a few centimetres with a folded towel or glove</li></ul></div>
+    <div class="box no"><h3>Avoid</h3><ul><li>Flickering fluorescent tubes – they flicker at 240 fps</li><li>A white wall right behind the ball</li><li>Dusk or a dim garage</li><li>The phone higher than about 13 cm – it measures worse</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <h2>Which phones work?</h2>
+  <p class="lead">An Android phone (Android 9 or newer) that can film slow motion at 240 frames per second at 1080p from an app. GolfLens is tested on <b>Samsung Galaxy S23</b> and <b>Galaxy S26 Ultra</b>; other recent phones can work too.</p>
+  <div class="box"><p style="margin:0">The first time you open it, GolfLens checks your camera and tells you plainly whether your phone can measure. The free version measures 10 shots every day with every number, so you can try it properly on your own phone before you pay anything. Not on iPhone.</p></div>
+</div></section>
+
+<section><div class="in">
+  <div class="warn"><h3>Safety first</h3><p style="margin:6px 0 0">Keep the phone out of the swing path – behind the ball and outside the target line, as above. Keep people out of the hitting area, and indoors make sure walls, ceilings and windows can take a full shot. A mishit or a rebound can go anywhere. You use GolfLens at your own risk – see the <a href="terms.html">terms of use</a>.</p></div>
+</div></section>
+
+<section><div class="in">
+  <h2>“Not measured”? Quick fixes</h2>
+  <p class="lead">GolfLens says “Not measured” rather than guess. When it happens, it is nearly always the setup.</p>
+  <div class="fix">
+    <details open><summary>Several in a row</summary><p>Check that the phone lies still, about 60 cm behind the ball, and that the ball sits in the green area on the camera screen.</p></details>
+    <details><summary>The ball isn't found</summary><p>Lower the phone (6–10 cm lens height), point it slightly up so the ball sits in the lower part of the picture, and get more light on the ball.</p></details>
+    <details><summary>Driver and woods miss</summary><p>Move the phone a little further back (70–80 cm), so the ball stays in the picture for longer.</p></details>
+    <details><summary>Wet or frosty mat</summary><p>Spray from the mat can hide the ball for the first shots. It usually settles after a few.</p></details>
+    <details><summary>Indoors</summary><p>Turn off fluorescent tubes and use daylight or strong LED light.</p></details>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <h2>After you hit</h2>
+  <p class="lead">You hear the carry about a second later. The <b>shot camera</b> then follows the ball in 3D to where it stops – on the range, or on the hole you are playing on GolfLens Links. Want it bigger? Open the address GolfLens shows in any web browser on a tablet, laptop or TV on the same Wi-Fi (or your phone's hotspot on the range).</p>
+  <figure><img src="shot-camera.jpg" width="1600" height="814" loading="lazy" alt="The GolfLens shot camera: an approach shot that finished on the green, with carry and the distance left to the pin"><figcaption>The shot camera on the phone</figcaption></figure>
+</div></section>
+
+<section class="cta"><div class="in">
+  <h2>Ready?</h2>
+  <p>Get GolfLens for Android – it takes three steps.</p>
+  <a class="btn" href="./#get">Get GolfLens for Android</a>
+  <p style="margin-top:18px">Stuck? Ask in <a href="https://discord.gg/vmcWFea8q" style="color:var(--lime)">#setup-help on Discord</a> or write to golflens.support@gmail.com.</p>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <div>© 2026 GolfLens · Made in Norway · golflens.support@gmail.com<br><small>The numbers are estimates for practice and entertainment. Google Play and the Google Play logo are trademarks of Google LLC.</small></div>
+  <div><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM">YouTube</a><a href="https://discord.gg/vmcWFea8q">Discord</a></div>
+</div></footer>
+</body></html>
