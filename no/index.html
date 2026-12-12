@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launch monitor-app for Android – golf uten stativ | GolfLens</title>
+<meta name="description" content="GolfLens gjør Android-mobilen din til en launch monitor for golf. Uten stativ og uten ekstra utstyr: len telefonen mot en vannflaske bak ballen og få ballfart, utgangsvinkel og carry etter hvert slag. Spill 18 hull i 3D.">
+<link rel="canonical" href="https://golflens.no/no/">
+<link rel="alternate" hreflang="nb" href="https://golflens.no/no/">
+<link rel="alternate" hreflang="en" href="https://golflens.no/">
+<link rel="alternate" hreflang="x-default" href="https://golflens.no/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article"><meta property="og:url" content="https://golflens.no/no/"><meta property="og:locale" content="nb_NO">
+<meta property="og:title" content="GolfLens – launch monitor-app for Android, uten stativ">
+<meta property="og:description" content="Bare mobilen: len den mot en vannflaske bak ballen og hør ballfart, utgangsvinkel og lengde etter hvert slag.">
+<meta property="og:image" content="https://golflens.no/shot-camera.jpg">
+<meta name="theme-color" content="#0d2219">
+<style>
+:root{--deep:#0d2219;--fair:#2e7d4f;--lime:#d4f53c;--ink:#14231b;--mut:#5d6f64;--sand:#f4efe2;--card:#fff;--line:#dfe6df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fbfaf6;line-height:1.6;font-size:17px}
+a{color:var(--fair)}
+.top{background:var(--deep);color:#eef4ee}
+.top .in{max-width:1080px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:20px}.brand b{color:var(--lime)}
+.top nav a{color:#cfe0d3;text-decoration:none;margin-left:18px;font-size:15px}.top nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--lime);color:#0d2219;font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px}
+.hero{background:linear-gradient(180deg,var(--deep),#17402c);color:#f3f7f1}
+.hero .in{max-width:1080px;margin:0 auto;padding:46px 22px 54px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:block;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:0}
+.hero p{color:#d5e2d8;font-size:19px;max-width:30em}
+.hero img{width:100%;height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.need{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.need li{background:rgba(212,245,60,.14);border:1px solid rgba(212,245,60,.45);border-radius:999px;padding:6px 14px;font-size:15px}
+main .in{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:54px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 10px}
+h3{margin:0 0 6px;font-size:20px}
+.lead{color:var(--mut);max-width:42em;margin:0 0 26px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.step .n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--lime);font-weight:800;margin-bottom:10px}
+.step p{color:var(--mut);margin:6px 0 0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+figure{margin:0}figure img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}figcaption{color:var(--mut);font-size:14px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.box ul{margin:8px 0 0;padding-left:20px}.box li{margin:4px 0}
+.ok{border-left:5px solid #4caf50}.no{border-left:5px solid #e0614f}
+.warn{background:#fff6e6;border:1px solid #f0d49a;border-radius:20px;padding:22px}
+.fix{display:grid;gap:12px}
+.fix details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.fix summary{font-weight:700;cursor:pointer}
+.fix p{color:var(--mut);margin:8px 0 2px}
+.cta{background:var(--deep);color:#eef4ee;text-align:center;border:0}
+.cta p{color:#cfe0d3}
+footer{background:#0a1a13;color:#9fb0a5;font-size:14px}
+footer .in{max-width:1080px;margin:0 auto;padding:26px 22px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{color:#cfe0d3;margin-right:16px}
+@media(max-width:860px){.hero .in,.duo,.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.top nav a.hide{display:none}}
+
+article p,article li{max-width:46em}article ul{padding-left:22px}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:12px}
+.tbl th,.tbl td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.tbl th{background:#eef3ec;font-size:15px}
+.tbl td,.tbl th{vertical-align:top}
+.top nav a.btn{color:#0d2219}.top nav a.btn:hover{color:#0d2219;filter:brightness(1.05)}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "inLanguage": "nb", "headline": "Launch monitor-app for Android – uten stativ og uten ekstra utstyr", "author": {"@type": "Organization", "name": "GolfLens"}, "publisher": {"@type": "Organization", "name": "GolfLens", "logo": {"@type": "ImageObject", "url": "https://golflens.no/icon-512.png"}}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://golflens.no/setup-photo.jpg", "mainEntityOfPage": "https://golflens.no/no/"}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "nb", "mainEntity": [{"@type": "Question", "name": "Finnes det en launch monitor-app for Android som bare bruker kameraet?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. GolfLens er en kamerabasert launch monitor-app for Android. Telefonen filmer slaget i sakte film med 240 bilder i sekundet og måler ballfart, utgangsvinkel og retning fra videoen. Carry, total og topphøyde regnes ut med en ballbanemodell."}}, {"@type": "Question", "name": "Trenger jeg stativ?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Telefonen ligger lavt, omtrent 60 cm bak ballen, lent mot en vannflaske, en sko eller en ballboks, med linsen 6–10 cm over bakken."}}, {"@type": "Question", "name": "Hvilke telefoner fungerer?", "acceptedAnswer": {"@type": "Answer", "text": "Android 9 eller nyere med et kamera som kan filme 240 fps sakte film fra en app. GolfLens er testet på Samsung Galaxy S23 og Galaxy S26 Ultra og sjekker kameraet ditt første gang du åpner appen."}}, {"@type": "Question", "name": "Hvor nøyaktig er den?", "acceptedAnswer": {"@type": "Answer", "text": "I våre tester var ballfarten i snitt innenfor omtrent 2 % og vanligvis innenfor ±5–8 % per slag, og utgangsvinkelen innenfor omtrent ±2°. Spinn er beregnet, og carry regnes ut. Ser ikke kameraet ballen godt nok, sier appen «Not measured» i stedet for å gjette. Tallene er for trening og moro."}}, {"@type": "Question", "name": "Hva koster det?", "acceptedAnswer": {"@type": "Answer", "text": "Gratisversjonen måler 10 slag hver dag med alle tall. GolfLens Pro koster 49 kr i måneden eller 349 kr i året, med 7 dager gratis prøvetid, og betales gjennom Google Play."}}, {"@type": "Question", "name": "Fungerer den innendørs i et nett?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, med godt lys: dagslys eller kraftig LED-lys. Lysrør som flimrer fungerer ikke ved 240 fps."}}, {"@type": "Question", "name": "Er appen på norsk?", "acceptedAnswer": {"@type": "Answer", "text": "Appen er på engelsk, med meter og kilometer i timen eller m/s. Hjelp på norsk får du på Discord og på e-post."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GolfLens", "item": "https://golflens.no/"}, {"@type": "ListItem", "position": 2, "name": "Launch monitor-app for Android (norsk)", "item": "https://golflens.no/no/"}]}]</script>
+</head><body>
+<header class="top"><div class="in">
+  <a class="brand" href="../">Golf<b>Lens</b></a>
+  <nav><a href="../setup.html" class="hide">Oppsett (engelsk)</a><a href="../" class="hide">English</a> <a class="btn" href="../#get" style="margin-left:18px">Last ned GolfLens</a></nav>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <span class="eyebrow">Launch monitor-app for Android</span>
+    <h1>Mobilen din som launch monitor – uten stativ og uten ekstra utstyr</h1>
+    <p>Len Android-telefonen mot en vannflaske bak ballen. GolfLens filmer hvert slag i 240 bilder i sekundet og sier ballfart, utgangsvinkel og lengde høyt et sekund senere – hjemme i nettet, på drivingrangen eller på øvingsfeltet før runden.</p>
+    <ul class="need"><li>Android 9+</li><li>240 fps-kamera</li><li>Uten stativ</li><li>Ingenting å kjøpe</li></ul>
+    <p style="margin-top:22px"><a class="btn" href="../#get">Last ned GolfLens for Android</a></p>
+  </div>
+  <img src="../setup-photo.jpg" width="1200" height="900" alt="En Android-telefon lent mot en vannflaske omtrent 60 cm bak en golfball – en kamerabasert launch monitor uten stativ">
+</div></div>
+
+<main><article>
+<section><div class="in">
+  <h2>Kort fortalt</h2>
+  <p>Du trenger ikke radar, sensorer eller stativ for å vite hvor langt du slår. <b>GolfLens</b> er en kamerabasert launch monitor-app for Android. Telefonen ligger på siden omtrent 60 cm bak ballen, lent mot en flaske, en sko eller en ballboks. Du slår som vanlig, og appen sier resultatet høyt omtrent et sekund senere. Ingen knapper mellom slagene.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Hva den måler</h2>
+  <table class="tbl">
+    <tr><th>Målt fra videoen</th><th>Regnet ut</th><th>Beregnet</th></tr>
+    <tr><td>Ballfart<br>Utgangsvinkel<br>Retning (venstre / høyre)</td><td>Carry og total lengde<br>Topphøyde<br>Landingsvinkel<br>Hvor langt ut til siden ballen ender</td><td>Spinn – ut fra kølle, ballfart og vinkel</td></tr>
+  </table>
+  <p style="margin-top:14px">Køllefart og sving-bane måles ikke. Temperatur, lufttrykk og høyde over havet påvirker hvor langt ballen flyr. Hvis du tillater omtrentlig posisjon, henter appen dem selv fra Meteorologisk institutt.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Hvorfor uten stativ?</h2>
+  <p>Mange kameraoppsett setter telefonen høyt på et stativ for å se ned på ballen. GolfLens ser i stedet <b>langs mållinjen fra like over bakken</b>: liggende, med linsen 6–10 cm opp, 60 cm bak ballen og 20–30 cm utenfor linjen, så kølla aldri passerer over telefonen. Da er det nok med det du har i golfbagen – en ballboks eller en vannflaske.</p>
+  <p>Appen hjelper deg å plassere den: legg ned en ball, og den sier fra – på skjermen og med stemme – om telefonen må nærmere, lenger bak eller mer til siden.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Mer enn tall</h2>
+  <ul>
+    <li><b>Slagkamera i 3D:</b> rett etter slaget følger kameraet ballen gjennom lufta og stopper der den lander.</li>
+    <li><b>18 hull på GolfLens Links:</b> par 72 med bunkere, vann og en øygreen. Dine målte slag bestemmer hvor ballen lander.</li>
+    <li><b>Storskjerm:</b> vis hvert slag på nettbrett, PC eller TV gjennom nettleseren – uten ekstra app.</li>
+    <li><b>My Bag:</b> se hvor langt hver kølle går, og hullene mellom dem.</li>
+  </ul>
+</div></section>
+
+<section><div class="in">
+  <h2>Pris</h2>
+  <p>Gratis: 10 målte slag hver dag med alle tall. GolfLens Pro: 49 kr i måneden eller 349 kr i året (rundt 29 kr i måneden), med 7 dager gratis prøvetid. Alt er med – banen, slagkameraet, storskjermen og hele historikken. Betales og sies opp i Google Play.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>Spørsmål og svar</h2>
+  <div class="fix"><details><summary>Finnes det en launch monitor-app for Android som bare bruker kameraet?</summary><p>Ja. GolfLens er en kamerabasert launch monitor-app for Android. Telefonen filmer slaget i sakte film med 240 bilder i sekundet og måler ballfart, utgangsvinkel og retning fra videoen. Carry, total og topphøyde regnes ut med en ballbanemodell.</p></details><details><summary>Trenger jeg stativ?</summary><p>Nei. Telefonen ligger lavt, omtrent 60 cm bak ballen, lent mot en vannflaske, en sko eller en ballboks, med linsen 6–10 cm over bakken.</p></details><details><summary>Hvilke telefoner fungerer?</summary><p>Android 9 eller nyere med et kamera som kan filme 240 fps sakte film fra en app. GolfLens er testet på Samsung Galaxy S23 og Galaxy S26 Ultra og sjekker kameraet ditt første gang du åpner appen.</p></details><details><summary>Hvor nøyaktig er den?</summary><p>I våre tester var ballfarten i snitt innenfor omtrent 2 % og vanligvis innenfor ±5–8 % per slag, og utgangsvinkelen innenfor omtrent ±2°. Spinn er beregnet, og carry regnes ut. Ser ikke kameraet ballen godt nok, sier appen «Not measured» i stedet for å gjette. Tallene er for trening og moro.</p></details><details><summary>Hva koster det?</summary><p>Gratisversjonen måler 10 slag hver dag med alle tall. GolfLens Pro koster 49 kr i måneden eller 349 kr i året, med 7 dager gratis prøvetid, og betales gjennom Google Play.</p></details><details><summary>Fungerer den innendørs i et nett?</summary><p>Ja, med godt lys: dagslys eller kraftig LED-lys. Lysrør som flimrer fungerer ikke ved 240 fps.</p></details><details><summary>Er appen på norsk?</summary><p>Appen er på engelsk, med meter og kilometer i timen eller m/s. Hjelp på norsk får du på Discord og på e-post.</p></details></div>
+</div></section>
+
+<section><div class="in">
+  <h2>Prøv den</h2>
+  <p>GolfLens er laget i Norge. Appen er i test på Google Play akkurat nå. Bli tester på <a href="../#get">golflens.no</a> – det tar to minutter. Spørsmål? Skriv på <a href="https://discord.gg/vmcWFea8q">Discord</a> (norsk går helt fint) eller til golflens.support@gmail.com.</p>
+  <p><a class="btn" href="../#get">Last ned GolfLens for Android</a></p>
+</div></section>
+</article></main>
+
+<footer><div class="in">
+  <div>© 2026 GolfLens · Laget i Norge · golflens.support@gmail.com<br><small>Tallene er estimater for trening og moro. Google Play og Google Play-logoen er varemerker for Google LLC.</small></div>
+  <div><a href="../">English</a><a href="../setup.html">Setup guide</a><a href="../privacy.html">Personvern</a><a href="../terms.html">Vilkår</a><a href="https://www.youtube.com/@GolfLensLM">YouTube</a><a href="https://discord.gg/vmcWFea8q">Discord</a></div>
+</div></footer>
+</body></html>
