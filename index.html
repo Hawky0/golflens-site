@@ -7,6 +7,9 @@
 <meta name="description" content="GolfLens is a camera-based golf launch monitor app for Android. No tripod and no extra equipment: lean your Samsung Galaxy or other Android phone on a water bottle behind the ball and it measures ball speed, launch angle and carry. Play 18 holes and watch every shot in 3D.">
 <meta name="keywords" content="golf launch monitor, camera based golf launch monitor, launch monitor app android, golf launch monitor app, launch monitor no tripod, launch monitor without extra equipment, golf launch monitor android, launch monitor samsung, golf app android, phone launch monitor, ball speed, carry distance, golf simulator app">
 <link rel="canonical" href="https://golflens.no/">
+<link rel="alternate" hreflang="en" href="https://golflens.no/">
+<link rel="alternate" hreflang="nb" href="https://golflens.no/no/">
+<link rel="alternate" hreflang="x-default" href="https://golflens.no/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0d2219">
 <meta property="og:type" content="website">
@@ -63,7 +66,8 @@ p{margin:0}a{color:inherit}
 .links a.on{color:#0d2219;background:var(--lime)}
 .nav .btn{min-height:40px;padding:0 16px}
 @media(min-width:761px){.nav .in{flex-wrap:nowrap}}
-@media(max-width:1100px){.nav .btn{display:none}}
+@media(max-width:1100px) and (min-width:761px){.nav .btn{display:none}}
+@media(max-width:760px){.nav .btn{margin-left:auto;min-height:36px;padding:0 14px;font-size:15px}}
 @media(max-width:760px){.nav .in{gap:8px}.links{order:3;width:100%;margin:0 -4px}}
 </style>
 <nav class="nav"><div class="in">
@@ -91,6 +95,7 @@ p{margin:0}a{color:inherit}
 @keyframes fly{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
 @media(max-width:760px){.scene{height:auto;display:flex;flex-direction:column}.htext{position:relative;left:auto;top:auto;max-width:none;padding:28px 16px 0}.scene svg{position:relative;height:340px;order:2}.read{position:relative;right:auto;bottom:auto;width:auto;margin:0 16px 24px;order:3}}
 .usp{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.usp li{background:rgba(212,245,60,.14);border:1px solid rgba(212,245,60,.45);color:#eef6e6;border-radius:999px;padding:6px 14px;font-size:15px}.usp b{color:#d4f53c}
+.free{margin:12px 0 0;color:#b9c8bd;font-size:15px}
 .eyebrow{display:block;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
 </style>
 <header class="hero" id="top">
@@ -98,12 +103,13 @@ p{margin:0}a{color:inherit}
     <svg id="range" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-label="An evening driving range with a phone leaning on a water bottle behind a golf ball, and the ball's flight landing near the 150 metre flag"></svg>
     <div class="htext">
       <h1><span class="eyebrow">Camera-based golf launch monitor app for Android</span>Know your distances. Anywhere you swing.</h1>
-      <p class="lead">In the net in your garden, on any driving range, on the practice ground before a round: lean your Android phone behind the ball and GolfLens measures every shot. Ball speed, launch and carry for every club, spoken out loud a second later. Then play 18 holes with the same swing – and watch every shot fly on a tablet or a big screen. Nothing else to buy.</p>
+      <p class="lead">Lean your Android phone behind the ball – no tripod – and hear ball speed, launch and distance a second after every shot. At home into a net, on any driving range, before a round. Then play 18 holes and watch every ball fly in 3D.</p>
+      <div class="row"><a class="btn" href="#get">Get GolfLens for Android</a><a class="ghost" href="#video">Watch the video</a></div>
+      <p class="free">Free to try · 10 measured shots every day · no account</p>
       <ul class="usp"><li><b>No tripod.</b> Lean the phone on a water bottle.</li><li><b>Nothing to buy.</b> Just your Android phone.</li><li><b>3D shot camera</b> follows every ball.</li></ul>
-      <div class="row"><a class="btn" href="#get">Get GolfLens for Android</a><a class="ghost" href="#how">See how it works</a></div>
     </div>
     <aside class="read" aria-label="Example result">
-      <div class="club"><span>7-iron · example shot</span><span>spoken aloud</span></div>
+      <div class="club"><span>7-iron · example shot</span><span>on screen and spoken</span></div>
       <div class="num carry"><b id="carry" style="font-weight:700">146</b><span>m carry</span></div>
       <div class="lbl">155 m total · 4 m right</div>
       <div class="kv"><div><span class="num">53.6</span>m/s ball speed</div><div><span class="num">17.8°</span>launch</div><div><span class="num">6,900</span>rpm spin est.</div></div>
@@ -469,7 +475,7 @@ details p{color:var(--mut);margin-top:8px}
 </div></section>
 <footer class="band ft"><div class="in">
   <div>© 2026 GolfLens · Made in Norway · golflens.support@gmail.com<br><small style="opacity:.75">Place the phone out of the swing path and keep the hitting area clear. GolfLens is used at your own risk; the numbers are estimates for practice and entertainment. Google Play and the Google Play logo are trademarks of Google LLC.</small></div>
-  <div><a href="android-golf-launch-monitor.html">Android launch monitor guide</a><a href="setup.html">Setup guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM" target="_blank" rel="noopener">YouTube</a><a href="https://discord.gg/vmcWFea8q" target="_blank" rel="noopener">Discord</a><a href="mailto:golflens.support@gmail.com">Contact</a></div>
+  <div><a href="android-golf-launch-monitor.html">Android launch monitor guide</a><a href="no/" hreflang="nb">Norsk</a><a href="setup.html">Setup guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM" target="_blank" rel="noopener">YouTube</a><a href="https://discord.gg/vmcWFea8q" target="_blank" rel="noopener">Discord</a><a href="mailto:golflens.support@gmail.com">Contact</a></div>
 </div></footer>
 
 <script>
