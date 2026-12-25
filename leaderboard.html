@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leaderboard: GolfLens Links and Daily Pin | GolfLens</title>
+<meta name="description" content="This week's leaderboard for GolfLens Links, the free 3D golf game, and for the Daily Pin with real shots. Everyone starts from zero on Monday.">
+<link rel="canonical" href="https://golflens.no/leaderboard.html">
+<meta property="og:title" content="GolfLens leaderboard: a new race every Monday"><meta property="og:description" content="Three new holes every day in the browser, or five real balls at the Daily Pin. Points add up all week."><meta property="og:image" content="https://golflens.no/play/cover.jpg"><meta property="og:url" content="https://golflens.no/leaderboard.html"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0d2219">
+<style>
+:root{--deep:#0d2219;--fair:#2e7d4f;--lime:#d4f53c;--ink:#14231b;--mut:#5d6f64;--sand:#f4efe2;--card:#fff;--line:#dfe6df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fbfaf6;line-height:1.6;font-size:17px}
+a{color:var(--fair)}
+.top{background:var(--deep);color:#eef4ee}
+.top .in{max-width:1080px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:20px}.brand b{color:var(--lime)}
+.top nav a{color:#cfe0d3;text-decoration:none;margin-left:18px;font-size:15px}.top nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--lime);color:#0d2219;font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px}
+.hero{background:linear-gradient(180deg,var(--deep),#17402c);color:#f3f7f1}
+.hero .in{max-width:1080px;margin:0 auto;padding:46px 22px 54px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.eyebrow{display:block;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:0}
+.hero p{color:#d5e2d8;font-size:19px;max-width:30em}
+.hero img{width:100%;height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.need{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.need li{background:rgba(212,245,60,.14);border:1px solid rgba(212,245,60,.45);border-radius:999px;padding:6px 14px;font-size:15px}
+main .in{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:54px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 10px}
+h3{margin:0 0 6px;font-size:20px}
+.lead{color:var(--mut);max-width:42em;margin:0 0 26px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.step .n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--lime);font-weight:800;margin-bottom:10px}
+.step p{color:var(--mut);margin:6px 0 0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
+figure{margin:0}figure img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}figcaption{color:var(--mut);font-size:14px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.box ul{margin:8px 0 0;padding-left:20px}.box li{margin:4px 0}
+.ok{border-left:5px solid #4caf50}.no{border-left:5px solid #e0614f}
+.warn{background:#fff6e6;border:1px solid #f0d49a;border-radius:20px;padding:22px}
+.fix{display:grid;gap:12px}
+.fix details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.fix summary{font-weight:700;cursor:pointer}
+.fix p{color:var(--mut);margin:8px 0 2px}
+.cta{background:var(--deep);color:#eef4ee;text-align:center;border:0}
+.cta p{color:#cfe0d3}
+footer{background:#0a1a13;color:#9fb0a5;font-size:14px}
+footer .in{max-width:1080px;margin:0 auto;padding:26px 22px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{color:#cfe0d3;margin-right:16px}
+@media(max-width:860px){.hero .in,.duo,.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.top nav a.hide{display:none}}
+.top nav a.btn{color:#0d2219}.top nav a.btn:hover{color:#0d2219;filter:brightness(1.05)}
+
+
+.stage{background:linear-gradient(180deg,rgba(13,34,25,.72),rgba(13,34,25,.5) 45%,var(--deep)),url(play/cover.jpg) center 30%/cover;color:#fff}
+.stage .in{max-width:900px;margin:0 auto;padding:44px 22px 0;text-align:center}.stage p{margin:10px auto 0;max-width:34em;font-size:19px;color:#e6efe8}.stage b{font-variant-numeric:tabular-nums}
+.tabs{display:inline-flex;gap:4px;background:rgba(9,26,17,.85);border-radius:999px;padding:5px;margin:24px 0 0}.tabs button{font:700 16px/1 system-ui,sans-serif;color:#cfe0d3;background:none;border:0;border-radius:999px;padding:14px 22px;cursor:pointer}.tabs [aria-selected=true]{background:var(--lime);color:#0d2219}.tabs button:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end;max-width:640px;margin:34px auto 0}.pod div{border-radius:18px 18px 0 0;padding:16px 8px 12px;background:#1d4a32;overflow-wrap:anywhere}.pod .p1{order:2;background:var(--lime);color:#0d2219;min-height:206px}.pod .p2{order:1;min-height:158px}.pod .p3{order:3;min-height:128px}.pod i{font-style:normal;font-weight:900;font-size:46px;line-height:1;display:block}.pod .p1 i{font-size:74px}.pod strong{display:block;font-size:18px;line-height:1.2;margin-top:8px}.pod span{font-weight:700;font-variant-numeric:tabular-nums}
+.list{background:var(--deep);color:#eef4ee;padding-top:1px}.list .in{max-width:640px!important;padding-bottom:46px!important}.list section{border:0}.row{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:6px;padding:13px 10px;border-bottom:1px solid #24402f;font-size:18px;font-variant-numeric:tabular-nums}.row i{font-style:normal;color:#9fb5a6}.row small{color:#9fb5a6;margin-left:8px}.msg{text-align:center;padding:22px 0 4px;color:#cfe0d3;font-size:18px}.act{text-align:center;padding-top:26px}.act p{color:#cfe0d3}
+@media(max-width:480px){.tabs button{padding:13px 15px}.pod strong{font-size:16px}}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/icon-512.png">
+</head><body>
+<header class="top"><div class="in"><a class="brand" href="./">Golf<b>Lens</b></a>
+<nav><a href="play/">Play</a><a href="daily-pin.html" class="hide">Daily Pin</a><a href="how-to.html" class="hide">How-to</a><a href="setup.html" class="hide">Setup guide</a> <a class="btn" href="./#get" style="margin-left:18px">Get GolfLens</a></nav></div></header>
+<div class="stage"><div class="in"><h1>This week's leaderboard</h1><p id="sub"></p><p id="clock"></p>
+<div class="tabs" role="tablist"><button role="tab" id="t0" aria-selected="true" aria-controls="out">Golf game</button><button role="tab" id="t1" aria-selected="false" aria-controls="out">Daily Pin</button></div>
+<div class="pod" id="pod"></div></div></div>
+<div class="list"><div class="in" style="margin:0 auto;padding:0 22px" id="out" role="tabpanel" aria-live="polite"><div id="rows"><p class="msg">Loading the leaderboard…</p></div><div class="act"><a class="btn" id="go" href="play/"></a><p id="last"></p></div></div></div>
+<main><section><div class="in grid2">
+<div class="box"><h3>GolfLens Links, the golf game</h3><p>Three holes a day, the same for everyone. Play them in your browser with your thumb, on any phone or computer. A birdie is worth more than a par, and close approaches, long putts and perfect strikes add points. Only your first round of the day counts.</p><a href="play/">Play today's round</a></div>
+<div class="box"><h3>Daily Pin, with real shots</h3><p>One distance a day. Hit five real balls with the GolfLens app on an Android phone, closest to the pin wins, up to 500 points a day. It is part of version 2.5.21 of the app.</p><a href="daily-pin.html">See today's pin</a></div>
+</div></section></main>
+<footer><div class="in">
+  <div>© 2026 GolfLens · Made in Norway · golflens.support@gmail.com<br><small>The numbers are estimates for practice and entertainment. Google Play and the Google Play logo are trademarks of Google LLC.</small></div>
+  <div><a href="./">Home</a><a href="guides/">Golf guides</a><a href="android-golf-launch-monitor.html">Android launch monitor guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM">YouTube</a><a href="https://discord.gg/vmcWFea8q">Discord</a></div>
+</div></footer>
+<script>
+const API='https://script.google.com/macros/s/AKfycbx0zFcf3eZ62lrCWIpcrNsAAAf68rzYMfIAC4m4b2m_xK7Wk-YLKofgQXo2rIVGaYWUDA/exec',$=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const key=t=>t.getFullYear()*1e4+(t.getMonth()+1)*100+t.getDate(),mon=o=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate()-(n.getDay()+6)%7-7*o)},num=n=>n.toLocaleString('en');
+const B=[{q:'&game=links',s:'Points from three new holes every day in GolfLens Links. Free, and nothing to install.',b:"Play today's round",h:'play/'},{q:'',s:'Points from five real balls a day, measured by the GolfLens app.',b:'Get GolfLens for Android',h:'./#get'}],cache={};let cur=0;
+const get=(i,o)=>cache[i+'/'+o]=cache[i+'/'+o]||fetch(API+'?week='+key(mon(o))+B[i].q,{credentials:'omit'}).then(r=>r.json()).catch(e=>{delete cache[i+'/'+o];throw e});
+async function show(i){cur=i;for(const k of[0,1])$('t'+k).setAttribute('aria-selected',k===i);$('sub').textContent=B[i].s;$('go').textContent=B[i].b;$('go').href=B[i].h;$('last').textContent='';$('pod').replaceChildren();$('rows').replaceChildren(el('p','msg','Loading the leaderboard…'));
+ try{const j=await get(i,0);if(cur!==i)return;const p=j.players;$('pod').replaceChildren(...[0,1,2].map(k=>{const d=el('div','p'+(k+1));d.append(el('i','',k+1),el('strong','',p[k]?p[k].name:k?'Open':'Yours to take'));if(p[k])d.append(el('span','',num(p[k].points)));return d}));
+  $('rows').replaceChildren(...(p.length?p.slice(3).map((x,k)=>{const r=el('div','row'),n=el('span','',x.name);n.append(el('small','',x.days+(x.days===1?' day':' days')));r.append(el('i','',k+4),n,el('b','',num(x.points)));return r}):[el('p','msg','Nobody has a score yet this week.')]));if(j.total>p.length)$('rows').append(el('p','msg','and '+num(j.total-p.length)+' more'));
+ }catch{if(cur===i)$('rows').replaceChildren(el('p','msg','The leaderboard could not be loaded. Try again in a moment.'))}
+ try{const l=await get(i,1);if(cur===i&&l.players.length)$('last').textContent="Last week's winner: "+l.players[0].name+' with '+num(l.players[0].points)+' points'}catch{}}
+$('t0').onclick=()=>show(0);$('t1').onclick=()=>show(1);
+const tick=()=>{const s=Math.max(0,(mon(-1)-new Date())/1000|0),d=s/86400|0,h=(s%86400)/3600|0,m=(s%3600)/60|0;$('clock').replaceChildren('Starts over in ',el('b','',(d?d+' d ':'')+h+' h '+m+' min'))};tick();setInterval(tick,20000);show(location.hash==='#daily-pin'?1:0);
+</script></body></html>
