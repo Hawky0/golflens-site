@@ -63,14 +63,14 @@ p{margin:0}a{color:inherit}
 .links a:hover{color:#fff;background:rgba(255,255,255,.07)}
 .links a.on{color:#0d2219;background:var(--lime)}
 .nav .btn{min-height:40px;padding:0 16px}
-@media(min-width:961px){.nav .in{flex-wrap:nowrap}.brand{flex:none}.links{min-width:0}}
-@media(max-width:1240px) and (min-width:961px){.nav .in{gap:8px}.links a{padding:8px 7px;font-size:15px}.nav .btn{padding:0 14px;font-size:15px}}
-@media(max-width:960px){.nav .btn{margin-left:auto;min-height:36px;padding:0 14px;font-size:15px}}
-@media(max-width:960px){.nav .in{gap:8px}.links{order:3;width:100%;margin:0 -4px}}
+@media(min-width:1081px){.nav .in{flex-wrap:nowrap}.brand{flex:none}.links{min-width:0}}
+@media(max-width:1560px) and (min-width:1081px){.nav .in{gap:8px}.links a{padding:8px 6px;font-size:14.5px}.nav .btn{padding:0 14px;font-size:15px}}
+@media(max-width:1080px){.nav .btn{margin-left:auto;min-height:36px;padding:0 14px;font-size:15px}}
+@media(max-width:1080px){.nav .in{gap:8px}.links{order:3;width:100%;margin:0 -4px}}
 </style>
 <nav class="nav"><div class="in">
   <a class="brand" href="#top" aria-label="GolfLens home"><svg width="34" height="34" viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="lr" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7BE495"/><stop offset="1" stop-color="#D4F53C"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="#16301f"/><circle cx="50" cy="58" r="23" fill="#081009" stroke="url(#lr)" stroke-width="6"/><path d="M53,54 C59,44 66,37 76,32" fill="none" stroke="#D4F53C" stroke-width="5" stroke-linecap="round"/><circle cx="77.5" cy="31" r="4" fill="#fff"/><circle cx="50" cy="58" r="9" fill="#fff"/></svg><span>Golf<b>Lens</b></span></a>
-  <div class="links" id="tabs"><a href="play/">Play</a><a href="leaderboard.html">Leaderboard</a><a href="#play">18 holes</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="how-to.html">How-to</a><a href="setup.html">Setup guide</a><a href="guides/">Guides</a></div>
+  <div class="links" id="tabs"><a href="#how">How it works</a><a href="#play">18 holes</a><a href="leaderboard.html">Leaderboard</a><a href="play/">Golf game</a><a href="#pricing">Pricing</a><a href="setup.html">Setup guide</a><a href="how-to.html">How-to</a><a href="#faq">FAQ</a></div>
   <a class="btn" href="#get">Get GolfLens</a>
 </div></nav>
 
@@ -145,7 +145,7 @@ p{margin:0}a{color:inherit}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid figcaption{color:var(--mut);font-size:14px;margin-top:8px}
 .vid .more{margin-top:18px}.vid .more a{color:inherit;font-weight:600}
-@media(max-width:760px){.vid .wrap{grid-template-columns:minmax(0,1fr)}.yt.tall{max-width:320px;margin:0 auto}}
+@media(max-width:760px){.vid .wrap{grid-template-columns:minmax(0,1fr)}.vid .wrap figure+figure{display:none}}
 </style>
 <section class="band vid" id="video"><div class="in">
   <span class="kick">Video</span>
@@ -183,9 +183,6 @@ document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',
 .screens span{border:1px solid #2f4a3b;border-radius:999px;padding:6px 14px;color:#dfe8e1;font-size:15px}
 @media(max-width:900px){.show .blk,.show .blk.flip{grid-template-columns:minmax(0,1fr)}.show .blk.flip .txt{order:0}}
 </style>
-<style>.game{position:relative;background:#0d2219 url(play/cover.jpg) center 40%/cover;color:#fff}.game:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,34,25,.9),rgba(13,34,25,.55) 48%,rgba(13,34,25,0) 80%)}.game .gi{position:relative;max-width:1160px;margin:0 auto;padding:clamp(64px,10vw,130px) 22px}.game h2{color:#fff;max-width:11em;margin:0 0 12px}.game p{max-width:27em;font-size:19px;color:#e6efe8;margin:0 0 24px}.game .ga{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.game .ga a:last-child{color:#fff;font-weight:600}@media(max-width:700px){.game:before{background:linear-gradient(180deg,rgba(13,34,25,.88),rgba(13,34,25,.6))}}</style>
-<section class="game" id="game"><div class="gi"><h2>Play the course with your thumb</h2><p>GolfLens Links is a free 3D golf game in your browser. Three new holes every day, the same for everyone, and a leaderboard that starts over on Monday.</p><div class="ga"><a class="btn" href="play/">Play today's round</a><a href="leaderboard.html">See the leaderboard</a></div></div></section>
-
 <section class="band show" id="play"><div class="in">
   <div class="blk" id="shotcam" style="margin-bottom:clamp(56px,8vw,110px)">
     <div class="txt">
@@ -243,6 +240,8 @@ document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',
     <figure class="tv"><div class="scr"><img src="live-range.jpg" width="1600" height="900" loading="lazy" alt="GolfLens range view on a big screen: a 7-iron flight with apex 28 metres, carry 152 metres and five 7-iron shots listed below"></div></figure>
   </div>
 </div></section>
+<style>.game{position:relative;background:#0d2219 url(play/cover.jpg) center 40%/cover;color:#fff}.game:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,34,25,.9),rgba(13,34,25,.55) 48%,rgba(13,34,25,0) 80%)}.game .gi{position:relative;max-width:1160px;margin:0 auto;padding:clamp(64px,10vw,130px) 22px}.game h2{color:#fff;max-width:11em;margin:0 0 12px}.game p{max-width:27em;font-size:19px;color:#e6efe8;margin:0 0 24px}.game .ga{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.game .ga a:last-child{color:#fff;font-weight:600}@media(max-width:700px){.game:before{background:linear-gradient(180deg,rgba(13,34,25,.88),rgba(13,34,25,.6))}}</style>
+<section class="game" id="game"><div class="gi"><h2>Play the course with your thumb</h2><p>No clubs at hand? The same course is also a free 3D game, in the app and in your browser. Three new holes every day, the same for everyone, and a leaderboard that starts over on Monday.</p><div class="ga"><a class="btn" href="play/">Play today's round</a><a href="leaderboard.html">See the leaderboard</a></div></div></section>
 
 <style>
 .how .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
@@ -267,7 +266,7 @@ document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',
       <div><h3>Hit as you always do</h3><p>It says “Ball detected” when your ball sits in the green area. The microphone catches the strike and only your own ball counts, not the bay next to you.</p></div>
     </article>
     <article class="step">
-      <svg viewBox="0 0 400 190" aria-hidden="true"><rect width="400" height="190" fill="#1d5234"/><path d="M0 136 L400 120 L400 190 L0 190Z" fill="#23603d"/><path d="M40 150 Q190 -20 350 120" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="350" cy="120" r="7" fill="#fff"/><rect x="232" y="22" width="132" height="54" rx="12" fill="#081009" stroke="#d4f53c" stroke-opacity=".5"/><text x="248" y="62" fill="#fff" font-family="Barlow Condensed" font-weight="700" font-size="34">146</text><text x="306" y="62" fill="#d4f53c" font-family="Barlow Condensed" font-weight="700" font-size="18">m carry</text></svg>
+      <svg viewBox="0 0 400 190" aria-hidden="true"><rect width="400" height="190" fill="#1d5234"/><path d="M0 136 L400 120 L400 190 L0 190Z" fill="#23603d"/><path d="M40 150 Q190 -20 350 120" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="350" cy="120" r="7" fill="#fff"/><rect x="232" y="22" width="132" height="54" rx="12" fill="#081009" stroke="#d4f53c" stroke-opacity=".5"/><text x="248" y="62" fill="#fff" font-family="Inter,Roboto,Arial,sans-serif" font-weight="700" font-size="30">146</text><text x="303" y="62" fill="#d4f53c" font-family="Inter,Roboto,Arial,sans-serif" font-weight="700" font-size="14">m carry</text></svg>
       <div><h3>Hear the number</h3><p>About a second later the distance is spoken – total by default, carry if you prefer – or “Not measured” if the camera could not see the ball well enough. It never guesses.</p></div>
     </article>
   </div>
@@ -282,7 +281,7 @@ document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',
 .pl svg{display:block;width:100%;height:150px}
 .pl div{padding:16px 18px 20px}.pl h3{font-size:22px}.pl p{color:var(--mut);font-size:16px;margin-top:6px}
 @media(max-width:1000px){.where .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.where .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.where .grid{gap:12px}.where .grid h3{font-size:17px}.where .grid p{font-size:14px}}
 </style>
 <section class="band where" id="where"><div class="in">
   <h2>The range in your pocket, wherever you practise.</h2>
@@ -347,9 +346,6 @@ document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',
   <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M13 23l5 5 9-14" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Guided setup</h3><p>Put a ball down and the app tells you, on screen and by voice, whether the phone should move.</p></div>
   <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M14 22l6 6 6-6M20 12v15" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Your data, exported</h3><p>Every shot to CSV for Excel or Google Sheets with Pro, in metres and yards. Backup and restore on any phone.</p></div>
   <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M20 10a10 10 0 1 0 0.1 0" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M20 14v7l4 3" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Metres or yards</h3><p>m/s or mph, left- or right-handed. Temperature, air pressure and altitude are set from the weather where you play.</p></div>
-  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M15 29V11l11 4-11 4" fill="#fff"/><ellipse cx="20" cy="29" rx="8" ry="2.2" fill="none" stroke="#fff" stroke-width="2"/></svg><h3>Play 18 holes</h3><p>18 holes, par 72, each with its own bunkers, water and green – from your garden or the range. See where every shot lands, how close you got to the pin, and chase a hole in one. GolfLens suggests a club from your own numbers, plays out chips and putts with real odds and keeps every scorecard.</p></div>
-  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><path d="M10 27C15 10 25 10 30 22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="30" cy="23" r="2.4" fill="#fff"/></svg><h3>Watch every shot fly</h3><p>Tap any shot in your history and watch it fly on a driving range, seen from where you stand, with apex, carry, roll and how far offline. Share it as a picture with one tap.</p></div>
-  <div class="f"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fair)"/><rect x="10" y="12" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M16 29h8M20 25v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Big screen</h3><p>Show every shot big – with its ball flight – and steer the session from a tablet, a laptop or a second phone – over your Wi-Fi or the phone's hotspot. No app needed on the other screen, just a browser.</p></div>
 </div></section>
 
 <style>
@@ -393,7 +389,7 @@ details[open] summary::after{content:"–"}
 details p{color:var(--mut);margin-top:8px}
 @media(max-width:900px){.faq .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>.gd{background:#fbfaf6}.gd .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}.gd .grid a{display:block;background:#fff;border:1px solid var(--line,#dfe6df);border-radius:18px;padding:18px;text-decoration:none;color:inherit}.gd .grid a b{display:block;font-size:18px;margin-bottom:6px}.gd .grid a span{color:var(--mut,#5d6f64);font-size:15px}</style>
+<style>.gd{background:#fbfaf6}@media(min-width:1000px){.gd .grid{grid-template-columns:repeat(5,minmax(0,1fr))!important}}.gd h2+p{margin-top:12px}.gd .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}.gd .grid a{display:block;background:#fff;border:1px solid var(--line,#dfe6df);border-radius:18px;padding:18px;text-decoration:none;color:inherit}.gd .grid a b{display:block;font-size:18px;margin-bottom:6px}.gd .grid a span{color:var(--mut,#5d6f64);font-size:15px}</style>
 <section class="band gd" id="guides"><div class="in" style="display:block">
   <h2>Golf guides with real numbers.</h2><p class="sub">How far each club goes, what adds distance off the tee, how weather changes carry – and how to practise at home. <a href="guides/">All guides →</a></p>
   <div class="grid"><a href="guides/golf-club-distance-chart.html"><b>How far should you hit each club?</b><span>Distance chart for every club at three swing speeds, plus a carry calculator.</span></a><a href="guides/how-to-hit-longer-drives.html"><b>How to hit longer drives</b><span>What ball speed, launch and spin are really worth off the tee.</span></a><a href="guides/weather-altitude-golf-distance.html"><b>Weather, altitude and distance</b><span>How many metres cold air and the mountains are worth.</span></a><a href="guides/practice-golf-at-home.html"><b>Practise golf at home with a net</b><span>Space, safety and a 20-minute plan that transfers to the course.</span></a><a href="guides/chipping-distance-control.html"><b>Chipping and pitching distance control</b><span>Landing spots, carry vs roll and a simple wedge system.</span></a></div>
@@ -438,7 +434,7 @@ details p{color:var(--mut);margin-top:8px}
 .chan .go{margin-left:auto;font-weight:600;color:var(--fair);white-space:nowrap}
 .chan.soon{pointer-events:none}.chan.soon .go{color:var(--mut)}
 @media(max-width:900px){.comm .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.chan{padding:14px}.chan .go{white-space:normal;text-align:right;max-width:5.5em;font-size:14px}}
+@media(max-width:600px){.chan{padding:14px}.chan{gap:12px}.chan>span:not(.ic):not(.go){min-width:0;flex:1}.chan .go{flex:none;font-size:14px}}
 </style>
 <section class="band comm" id="community"><div class="in">
   <div><h2>Talk golf with other GolfLens players.</h2><p class="sub">Compare numbers, share your setup, ask for help and tell us what to build next. The forum is where new features are decided.</p></div>
@@ -456,7 +452,7 @@ details p{color:var(--mut);margin-top:8px}
 .play small{display:block;font-size:12px;color:#c9d1cc;line-height:1.1}.play strong{font-size:20px;line-height:1.1}
 .ft{background:#081510;color:#9fb0a5;font-size:15px}
 .ft .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.ft a{color:#d6e1d9;text-decoration:none;margin-right:18px}.ft a:hover{color:#fff}
+.ft a{color:#d6e1d9;text-decoration:none;margin-right:18px;display:inline-block;padding:4px 0}.ft a:hover{color:#fff}
 </style>
 <style>
 .join{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
@@ -489,8 +485,8 @@ const LINKS={discord:"https://discord.gg/vmcWFea8q",facebook:""};
 const cv=document.getElementById('carry');
 if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const t0=performance.now()+1600;const tick=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1100));cv.textContent=Math.round(146*(1-(1-k)**3));if(k<1)requestAnimationFrame(tick)};cv.textContent='0';requestAnimationFrame(tick)}
 const tabs=[...document.querySelectorAll('#tabs a')];
-const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id));const on=tabs.find(t=>t.classList.contains('on'));if(on&&on.parentElement.scrollWidth>on.parentElement.clientWidth)on.parentElement.scrollTo({left:on.offsetLeft-40,behavior:'smooth'})}},{rootMargin:'-45% 0px -50% 0px'});
-tabs.forEach(t=>{const h=t.getAttribute('href');const el=h[0]==='#'&&document.querySelector(h);if(el)spy.observe(el)});
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id));const on=tabs.find(t=>t.classList.contains('on'));if(!on&&e.target.id==='top')tabs[0].parentElement.scrollTo({left:0,behavior:'smooth'});if(on&&on.parentElement.scrollWidth>on.parentElement.clientWidth)on.parentElement.scrollTo({left:on.offsetLeft-40,behavior:'smooth'})}},{rootMargin:'-45% 0px -50% 0px'});
+tabs.forEach(t=>{const h=t.getAttribute('href');const el=h[0]==='#'&&document.querySelector(h);if(el)spy.observe(el)});spy.observe(document.getElementById('top'));
 for(const k in LINKS){const a=document.getElementById('lnk-'+k);if(!a)continue;if(LINKS[k]){a.href=LINKS[k];a.target='_blank';a.rel='noopener'}else{a.classList.add('soon');a.removeAttribute('href');a.querySelector('.go').textContent='Opens at launch'}}
 const bag=[["Dr",205],["5W",172],["4H",160],["6i",145],["7i",135],["8i",124],["9i",112],["PW",100]];
 const max=220;
