@@ -8,76 +8,14 @@
 <meta property="og:image" content="https://golflens.no/shot-camera.jpg">
 <meta property="og:url" content="https://golflens.no/how-to.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0d2219">
-<style>
-:root{--deep:#0d2219;--fair:#2e7d4f;--lime:#d4f53c;--ink:#14231b;--mut:#5d6f64;--sand:#f4efe2;--card:#fff;--line:#dfe6df}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fbfaf6;line-height:1.6;font-size:17px}
-a{color:var(--fair)}
-.top{background:var(--deep);color:#eef4ee}
-.top .in{max-width:1080px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:16px;justify-content:space-between}
-.brand{color:#fff;text-decoration:none;font-weight:800;font-size:20px}.brand b{color:var(--lime)}
-.top nav a{color:#cfe0d3;text-decoration:none;margin-left:18px;font-size:15px}.top nav a:hover{color:#fff}
-.btn{display:inline-block;background:var(--lime);color:#0d2219;font-weight:700;text-decoration:none;border-radius:999px;padding:11px 22px}
-.hero{background:linear-gradient(180deg,var(--deep),#17402c);color:#f3f7f1}
-.hero .in{max-width:1080px;margin:0 auto;padding:46px 22px 54px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
-.eyebrow{display:block;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:600}
-h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;margin:0}
-.hero p{color:#d5e2d8;font-size:19px;max-width:30em}
-.hero img{width:100%;height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
-.need{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
-.need li{background:rgba(212,245,60,.14);border:1px solid rgba(212,245,60,.45);border-radius:999px;padding:6px 14px;font-size:15px}
-main .in{max-width:1080px;margin:0 auto;padding:0 22px}
-section{padding:54px 0;border-bottom:1px solid var(--line)}
-h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 10px}
-h3{margin:0 0 6px;font-size:20px}
-.lead{color:var(--mut);max-width:42em;margin:0 0 26px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.step .n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--lime);font-weight:800;margin-bottom:10px}
-.step p{color:var(--mut);margin:6px 0 0}
-.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:26px}
-figure{margin:0}figure img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}figcaption{color:var(--mut);font-size:14px;margin-top:8px}
-.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.box ul{margin:8px 0 0;padding-left:20px}.box li{margin:4px 0}
-.ok{border-left:5px solid #4caf50}.no{border-left:5px solid #e0614f}
-.warn{background:#fff6e6;border:1px solid #f0d49a;border-radius:20px;padding:22px}
-.fix{display:grid;gap:12px}
-.fix details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
-.fix summary{font-weight:700;cursor:pointer}
-.fix p{color:var(--mut);margin:8px 0 2px}
-.cta{background:var(--deep);color:#eef4ee;text-align:center;border:0}
-.cta p{color:#cfe0d3}
-footer{background:#0a1a13;color:#9fb0a5;font-size:14px}
-footer .in{max-width:1080px;margin:0 auto;padding:26px 22px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-footer a{color:#cfe0d3;margin-right:16px;display:inline-block;padding:4px 0}
-@media(max-width:860px){.hero .in,.duo,.grid2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.top nav a.hide{display:none}.top nav{display:flex;align-items:center;white-space:nowrap}.top nav a.btn{padding:8px 16px;font-size:15px}}
-.top nav a.btn{color:#0d2219}.top nav a.btn:hover{color:#0d2219;filter:brightness(1.05)}
-
-.how{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
-.how.flip{grid-template-columns:minmax(0,1fr) 300px}.how.flip .yt{order:2}
-.how .lead{margin-bottom:18px;font-size:19px}
-.do{margin:0 0 18px;padding-left:24px}.do li{margin:9px 0;padding-left:4px}.do li::marker{color:var(--fair);font-weight:800}
-.yt{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:0;border-radius:22px;overflow:hidden;background:#050807;cursor:pointer;box-shadow:0 18px 40px rgba(13,34,25,.28)}
-.yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}.yt:hover img{transform:scale(1.03)}
-.yt:focus-visible{outline:4px solid var(--fair);outline-offset:4px}
-.yt .pl{position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;border-radius:16px;background:rgba(0,0,0,.74);display:grid;place-items:center}.yt:hover .pl{background:#e62117}
-.yt .pl:after{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:5px}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.jump a{color:#eef6e6;text-decoration:none;border:1px solid rgba(212,245,60,.45);background:rgba(212,245,60,.14);border-radius:999px;padding:8px 16px;font-size:16px}
-.hero .in.one{grid-template-columns:minmax(0,1fr)}
-@media(prefers-reduced-motion:reduce){.yt img{transition:none}}
-@media(max-width:760px){.how,.how.flip{grid-template-columns:minmax(0,1fr)}.how.flip .yt{order:0}.yt{max-width:300px;margin:0 auto}section{padding:40px 0}}
-</style>
+<meta name="theme-color" content="#0a1c13">
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/site.css"><style>.how{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}.how.flip{grid-template-columns:minmax(0,1fr) 300px}.how.flip .yt{order:2}.how .lead{margin-bottom:18px}.do{margin:0 0 20px;padding-left:24px}.do li{margin:9px 0;padding-left:4px}.do li::marker{color:var(--sand);font-weight:600}.jump{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-weight:600}@media(max-width:760px){.how,.how.flip{grid-template-columns:minmax(0,1fr)}.how.flip .yt{order:0}.how .yt{max-width:290px}}</style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "VideoObject", "name": "Where to place your phone as a golf launch monitor", "description": "A cracked-phone lesson in where to place an Android phone for GolfLens: in landscape, about 60 cm behind the ball and 20–30 cm to the far side, leaning on a water bottle.", "thumbnailUrl": "https://golflens.no/img/howto/phone.jpg", "uploadDate": "2026-12-23T06:35:00+01:00", "duration": "PT16S", "embedUrl": "https://www.youtube.com/embed/CBH9AcOI1kc", "contentUrl": "https://www.youtube.com/shorts/CBH9AcOI1kc"}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "Golf simulator on your TV, from your phone", "description": "How to show GolfLens on a TV: turn on Big screen, open the link in the TV browser on the same Wi-Fi, and hit into a net.", "thumbnailUrl": "https://golflens.no/img/howto/tv.jpg", "uploadDate": "2026-12-23T06:35:00+01:00", "duration": "PT18S", "embedUrl": "https://www.youtube.com/embed/ESqY9FQtPMg", "contentUrl": "https://www.youtube.com/shorts/ESqY9FQtPMg"}, {"@context": "https://schema.org", "@type": "VideoObject", "name": "How much golf distance do you lose in cold weather?", "description": "The same 7-iron launch at 20 °C and 0 °C: about 5 m shorter from the air alone, in the GolfLens ball-flight model.", "thumbnailUrl": "https://golflens.no/img/howto/winter.jpg", "uploadDate": "2026-12-23T06:35:00+01:00", "duration": "PT16S", "embedUrl": "https://www.youtube.com/embed/Gi1Tqp_WdTg", "contentUrl": "https://www.youtube.com/shorts/Gi1Tqp_WdTg"}]</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/icon-512.png">
 </head><body>
-<header class="top"><div class="in">
-  <a class="brand" href="./">Golf<b>Lens</b></a>
-  <nav><a href="play/">Play</a><a href="leaderboard.html" class="hide">Leaderboard</a><a href="setup.html" class="hide">Setup guide</a><a href="guides/" class="hide">Golf guides</a><a href="./#faq" class="hide">FAQ</a> <a class="btn" href="./#get" style="margin-left:18px">Get GolfLens</a></nav>
-</div></header>
+<header class="top"><div class="in"><a class="brand" href="/" aria-label="GolfLens">Golf<b>Lens</b></a><details class="menu"><summary>Menu</summary></details><nav class="links" aria-label="Main"><a href="/#how">How it works</a><a href="/#course">The course</a><a href="/play/">Golf game</a><a href="/leaderboard.html">Leaderboard</a><a href="/#pricing">Pricing</a><a href="/setup.html">Setup guide</a><a href="/how-to.html" aria-current=page>Videos</a><a href="/#faq">FAQ</a></nav><a class="btn" href="/#get">Get GolfLens</a></div></header><script>document.querySelector(".links").addEventListener("click",()=>{document.querySelector(".menu").open=false})</script>
 <div class="hero"><div class="in one"><div>
-  <span class="eyebrow">How-to videos</span>
+  
   <h1>How to use GolfLens, in under 20 seconds each.</h1>
   <p>One thing per video. No phones or TVs were harmed. Well, not real ones.</p>
   <div class="jump"><a href="#put">Phone placement</a><a href="#tv">Golf on your TV</a><a href="#winter">Winter distances</a></div>
@@ -85,26 +23,23 @@ footer a{color:#cfe0d3;margin-right:16px;display:inline-block;padding:4px 0}
 <main>
 <section id="put"><div class="in how">
   <button class="yt" data-yt="CBH9AcOI1kc" aria-label="Play: Where to put your phone"><img src="img/howto/phone.jpg" width="540" height="960" alt="Android phone in landscape leaning on a water bottle behind a golf ball – a frame from the video"><span class="pl"></span></button>
-  <div><h2>Where to place your phone as a launch monitor</h2><p class="lead">Put it right behind the ball and the club finds it first. This is the safe spot.</p><ol class="do"><li><b>Landscape</b>, standing on its long edge, lens at the top and facing the ball</li><li>About <b>60 cm (2 ft) behind</b> the ball</li><li><b>20–30 cm (8–12 in) to the far side</b> of the target line, away from you</li><li>Lean it on a water bottle, a shoe or a ball box</li></ol><p><a href="setup.html">Full setup guide with photos →</a></p></div>
+  <div><h2>Where to place your phone as a launch monitor</h2><p class="lead">Put it right behind the ball and the club finds it first. This is the safe spot.</p><ol class="do"><li><b>Landscape</b>, standing on its long edge, lens at the top and facing the ball</li><li>About <b>60 cm (2 ft) behind</b> the ball</li><li><b>20–30 cm (8–12 in) to the far side</b> of the target line, away from you</li><li>Lean it on a water bottle, a shoe or a ball box</li></ol><p><a href="setup.html">Full setup guide with photos</a></p></div>
 </div></section>
 <section id="tv"><div class="in how flip">
   <button class="yt" data-yt="ESqY9FQtPMg" aria-label="Play: Play golf on your TV"><img src="img/howto/tv.jpg" width="540" height="960" alt="Hole in one on the GolfLens golf simulator course on a TV – a frame from the video" loading="lazy"><span class="pl"></span></button>
-  <div><h2>Golf simulator on your TV, from your phone</h2><p class="lead">Your real shots on an 18-hole course, full screen, from the net at home. No app or cable needed on the TV.</p><ol class="do"><li>In GolfLens, tap <b>Big screen</b> and switch it on</li><li>Open the link it shows in the <b>web browser</b> on your TV, tablet or laptop. Same Wi-Fi as the phone.</li><li>Phone behind the ball, <b>net in front</b>, and hit. Never towards the TV.</li></ol><p><a href="./#faq">TV without a browser? See the FAQ →</a></p></div>
+  <div><h2>Golf simulator on your TV, from your phone</h2><p class="lead">Your real shots on an 18-hole course, full screen, from the net at home. No app or cable needed on the TV.</p><ol class="do"><li>In GolfLens, tap <b>Big screen</b> and switch it on</li><li>Open the link it shows in the <b>web browser</b> on your TV, tablet or laptop. Same Wi-Fi as the phone.</li><li>Phone behind the ball, <b>net in front</b>, and hit. Never towards the TV.</li></ol><p><a href="./#faq">TV without a browser? See the FAQ</a></p></div>
 </div></section>
 <section id="winter"><div class="in how">
   <button class="yt" data-yt="Gi1Tqp_WdTg" aria-label="Play: What the cold really costs you"><img src="img/howto/winter.jpg" width="540" height="960" alt="A golfer in four jumpers in the snow – a frame from the video" loading="lazy"><span class="pl"></span></button>
-  <div><h2>How much distance do you lose in cold weather?</h2><p class="lead">Less than you tell people. Same 7-iron, same launch: the cold air alone is worth about half a club.</p><ul class="do"><li>20 °C (68 °F): <b>142 m</b> (156 yd)</li><li>0 °C (32 °F): <b>137 m</b> (150 yd)</li><li>A cold ball and four jumpers cost more on top</li><li>From the ball-flight model in the app: 50 m/s ball speed, 18.5° launch</li></ul><p><a href="guides/weather-altitude-golf-distance.html">Weather, altitude and distance →</a></p></div>
+  <div><h2>How much distance do you lose in cold weather?</h2><p class="lead">Less than you tell people. Same 7-iron, same launch: the cold air alone is worth about half a club.</p><ul class="do"><li>20 °C (68 °F): <b>142 m</b> (156 yd)</li><li>0 °C (32 °F): <b>137 m</b> (150 yd)</li><li>A cold ball and four jumpers cost more on top</li><li>From the ball-flight model in the app: 50 m/s ball speed, 18.5° launch</li></ul><p><a href="guides/weather-altitude-golf-distance.html">Weather, altitude and distance</a></p></div>
 </div></section>
 <section class="cta"><div class="in">
   <h2>Your turn.</h2>
   <p>An Android phone, a water bottle and a ball. That's the kit.</p>
   <a class="btn" href="./#get">Get GolfLens for Android</a>
-  <p style="margin-top:18px">More videos on <a href="https://www.youtube.com/@GolfLensLM" style="color:var(--lime)">YouTube</a>. Playing a video loads it from YouTube.</p>
+  <p style="margin-top:18px">More videos on <a href="https://www.youtube.com/@GolfLensLM">YouTube</a>. Playing a video loads it from YouTube.</p>
 </div></section>
 </main>
-<footer><div class="in">
-  <div>© 2026 GolfLens · Made in Norway · golflens.support@gmail.com<br><small>The numbers are estimates for practice and entertainment. Google Play and the Google Play logo are trademarks of Google LLC.</small></div>
-  <div><a href="./">Home</a><a href="guides/">Golf guides</a><a href="android-golf-launch-monitor.html">Android launch monitor guide</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM">YouTube</a><a href="https://discord.gg/vmcWFea8q">Discord</a></div>
-</div></footer>
+<footer><div class="in"><div><span class="brand">Golf<b>Lens</b></span><p>Built in Norway by a golfer who wanted real numbers on every range.</p><small>The numbers are estimates for practice and entertainment. Keep the hitting area clear and the phone out of the swing path; you use GolfLens at your own risk. Google Play and the Google Play logo are trademarks of Google LLC.</small></div><nav aria-label="All pages"><a href="/">Home</a><a href="/play/">Play the golf game</a><a href="/leaderboard.html">Leaderboard</a><a href="/daily-pin.html">Daily Pin</a><a href="/setup.html">Setup guide</a><a href="/how-to.html">Videos</a><a href="/guides/">Golf guides</a><a href="/android-golf-launch-monitor.html">Launch monitor on Android</a><a href="/no/">Norsk</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a><a href="https://www.youtube.com/@GolfLensLM">YouTube</a><a href="https://discord.gg/vmcWFea8q">Discord</a><a href="mailto:golflens.support@gmail.com">E-mail us</a></nav></div></footer>
 <script>document.querySelectorAll('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceChildren(f);b.style.cursor='default'},{once:true}))</script>
 </body></html>
